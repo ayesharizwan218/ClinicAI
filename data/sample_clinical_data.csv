@@ -1,0 +1,1531 @@
+appointment_id,age,gender,department,appointment_day,time_slot,days_until_appointment,distance_km,previous_appointments,previous_no_shows,sms_reminder,check_in_time,no_show
+1,27.0,Male,pediatrics ,Mon,Afternoon,5,6.2,1,0,No,09:00,No
+2,86.0,Female,pediatrics ,Mon,Morning,46,21.5,1,0,Yes,,Yes
+3,51.0,Male,General,Fri,Afternoon,39,0.4,2,0,No,09:00,No
+4,,Female,Dental,Tue,Evening,26,33.2,3,0,Yes,09:00,No
+5,1.0,Male,General,Thu,Evening,25,3.3,1,1,Yes,,Yes
+6,51.0,Male,Cardiology,Tue,Morning,51,3.5,0,0,Yes,,Yes
+7,56.0,Male,Dental,Wed,Morning,5,5.0,3,1,No,09:00,No
+8,83.0,Female,General,Fri,Afternoon,41,0.9,1,0,Yes,09:00,No
+9,21.0,Male,Dental,Wed,Evening,12,6.7,2,1,No,09:00,No
+10,15.0, female,Cardiology,Wed,Morning,5,8.9,0,0,No,09:00,No
+11,89.0,Male,Dental,Wed,Morning,31,11.1,0,0,Yes,09:00,No
+12,49.0,Male,pediatrics ,Tue,Morning,58,19.3,4,1,No,,Yes
+13,3.0,Female,General,Wed,Morning,44,2.5,3,0,Yes,09:00,No
+14,10.0,Male,pediatrics ,Wed,Morning,45,19.5,6,0,Yes,09:00,No
+15,43.0,Female,General,Mon,Evening,43,10.0,1,0,No,,Yes
+16,55.0,Female,General,Wed,Evening,47,2.6,2,1,Yes,09:00,No
+17,22.0, female,Cardiology,Thu,Afternoon,30,2.2,2,1,Yes,09:00,No
+18,33.0, female,Cardiology,Mon,Morning,7,9.0,1,1,Yes,,Yes
+19,66.0,M,General,Fri,Evening,50,8.5,3,1,No,,Yes
+20,87.0,Female,Cardiology,Fri,Morning,27,8.3,4,0,Yes,09:00,No
+21,44.0,Female,pediatrics ,Thu,Morning,30,16.9,2,2,Yes,,Yes
+22,37.0,Female,Dental,Mon,Morning,22,15.3,3,1,No,,Yes
+23,33.0,Female,Dental,Wed,Afternoon,10,7.0,4,2,Yes,09:00,No
+24,13.0,Male,General,Fri,Evening,55,4.8,2,1,No,,Yes
+25,5.0,Male,General,Mon,Afternoon,46,3.6,1,1,Yes,09:00,No
+26,75.0,Female,Cardiology,Thu,Afternoon,38,1.7,5,0,No,09:00,No
+27,4.0,Female,pediatrics ,Fri,Afternoon,24,2.6,1,0,No,09:00,No
+28,74.0,Female,pediatrics ,Mon,Evening,49,8.5,3,0,Yes,09:00,No
+29,23.0,Male,General,Tue,Evening,32,10.7,0,0,Yes,09:00,No
+30,62.0,Male,Cardiology,Thu,Afternoon,26,5.5,4,0,No,,Yes
+31,85.0,Female,Cardiology,Fri,Afternoon,27,29.0,3,0,No,,Yes
+32,67.0,Female,Dental,Thu,Afternoon,13,2.6,2,0,Yes,09:00,No
+33,65.0,Female,General,Wed,Evening,5,1.5,0,0,No,09:00,No
+34,24.0,Female,Cardiology,Thu,Afternoon,33,28.6,2,1,Yes,,Yes
+35,54.0, female,pediatrics ,Wed,Evening,53,1.9,5,1,No,,Yes
+36,58.0,Male,Cardiology,Wed,Morning,3,5.5,2,1,No,09:00,No
+37,38.0,Female,pediatrics ,Thu,Evening,51,3.8,1,0,No,,Yes
+38,4.0,Male,Dental,Mon,Evening,49,8.9,0,0,No,09:00,No
+39,82.0,Female,Dental,Tue,Evening,16,5.2,1,1,Yes,09:00,No
+40,18.0,Female,Cardiology,Mon,Evening,37,10.7,0,0,No,09:00,No
+41,87.0,Male,pediatrics ,Thu,Afternoon,9,12.4,6,1,No,09:00,No
+42,83.0,Female,General,Thu,Morning,45,1.7,4,0,No,,Yes
+43,2.0,Female,pediatrics ,Mon,Afternoon,42,3.5,5,2,No,,Yes
+44,66.0,Male,pediatrics ,Mon,Afternoon,21,11.4,5,2,No,09:00,No
+45,57.0, female,Dental,Tue,Morning,4,14.1,1,1,No,,Yes
+46,21.0,Female,pediatrics ,Tue,Morning,58,7.8,1,0,No,09:00,No
+47,73.0,Male,Dental,Wed,Morning,26,,2,1,No,09:00,No
+48,10.0,Female,Dental,Wed,Afternoon,53,17.6,4,2,Yes,,Yes
+49,23.0,Male,General,Tue,Morning,40,5.2,3,1,Yes,,Yes
+50,85.0,Female,General,Mon,Evening,46,7.7,1,1,Yes,,Yes
+51,67.0,Male,General,Thu,Morning,45,15.3,3,1,Yes,,Yes
+52,10.0,Female,General,Thu,Evening,11,,3,0,Yes,09:00,No
+53,13.0, female,pediatrics ,Thu,Evening,21,6.4,5,1,Yes,09:00,No
+54,23.0,Male,General,Fri,Afternoon,28,3.6,2,1,Yes,09:00,No
+55,7.0,Female,General,Fri,Afternoon,29,6.3,1,1,No,09:00,No
+56,17.0,Male,pediatrics ,Fri,Evening,2,6.8,2,0,Yes,09:00,No
+57,51.0,Female,Cardiology,Thu,Morning,32,3.5,2,0,No,09:00,No
+58,1.0,Male,pediatrics ,Mon,Evening,9,3.9,3,1,Yes,09:00,No
+59,26.0,Female,pediatrics ,Tue,Afternoon,44,16.0,3,0,Yes,,Yes
+60,28.0,Female,Dental,Wed,Morning,40,9.7,0,0,No,,Yes
+61,87.0,Male,pediatrics ,Thu,Evening,55,5.5,1,1,No,,Yes
+62,87.0,Female,pediatrics ,Fri,Afternoon,44,2.7,3,1,No,09:00,No
+63,76.0,Male,General,Thu,Morning,21,4.0,4,1,No,09:00,No
+64,31.0,Male,General,Tue,Afternoon,58,1.4,1,0,No,,Yes
+65,47.0,Female,Cardiology,Thu,Afternoon,24,8.0,3,2,No,09:00,No
+66,45.0,Female,Dental,Thu,Evening,19,3.8,0,0,Yes,09:00,No
+67,77.0,Male,pediatrics ,Thu,Afternoon,54,8.4,2,2,No,09:00,No
+68,67.0,Male,General,Wed,Evening,22,11.3,3,0,No,09:00,No
+69,81.0,Female,General,Thu,Evening,4,8.5,2,1,Yes,09:00,No
+70,50.0,Female,Cardiology,Tue,Morning,28,5.0,4,1,Yes,09:00,No
+71,82.0,Male,Cardiology,Tue,Afternoon,47,3.3,2,0,No,,Yes
+72,67.0,Male,pediatrics ,Tue,Morning,11,2.4,5,3,Yes,09:00,No
+73,66.0,Male,Cardiology,Tue,Afternoon,27,15.0,3,0,No,09:00,No
+74,59.0,Female,pediatrics ,Thu,Morning,7,8.2,4,1,Yes,09:00,No
+75,30.0,Male,General,Tue,Afternoon,41,5.2,3,1,Yes,,Yes
+76,250.0,Male,General,Mon,Morning,28,10.3,6,2,Yes,,Yes
+77,32.0,Female,pediatrics ,Mon,Afternoon,19,13.4,2,0,No,09:00,No
+78,58.0,Female,General,Fri,Afternoon,13,3.8,3,1,Yes,09:00,No
+79,23.0,Female,General,Wed,Evening,33,8.1,1,0,No,09:00,No
+80,72.0,Male,Dental,Wed,Evening,40,8.2,5,2,No,09:00,No
+81,51.0,Female,General,Fri,Afternoon,56,,2,0,Yes,09:00,No
+82,64.0,Male,General,Mon,Afternoon,26,,0,0,No,09:00,No
+83,20.0,Male,Cardiology,Fri,Evening,9,3.2,2,0,Yes,09:00,No
+84,71.0,Female,Dental,Thu,Evening,49,8.7,0,0,No,09:00,No
+85,72.0,Male,Dental,Thu,Morning,37,10.9,2,0,Yes,09:00,No
+86,13.0,Male,Dental,Wed,Afternoon,42,7.6,4,1,Yes,,Yes
+87,32.0,Female,General,Thu,Evening,5,,2,1,No,,Yes
+88,61.0,Male,Cardiology,Tue,Morning,18,5.1,1,0,No,09:00,No
+89,,Male,Cardiology,Tue,Morning,46,7.7,3,2,No,,Yes
+90,66.0,Female,Cardiology,Fri,Evening,49,1.8,1,0,No,09:00,No
+91,42.0,Male,Dental,Tue,Evening,26,3.1,2,0,Yes,,Yes
+92,27.0,Male,General,Thu,Afternoon,48,3.9,2,0,Yes,09:00,No
+93,81.0,Female,Dental,Fri,Afternoon,50,5.8,1,0,Yes,,Yes
+94,78.0,M,pediatrics ,Wed,Afternoon,23,2.1,1,0,No,09:00,No
+95,80.0,Male,Dental,Tue,Afternoon,53,10.2,2,0,Yes,09:00,No
+96,28.0,Male,Cardiology,Fri,Evening,17,3.6,3,0,Yes,09:00,No
+97,39.0,Female,Cardiology,Fri,Evening,14,25.7,4,2,Yes,,Yes
+98,22.0,Female,Dental,Wed,Afternoon,40,3.7,3,0,Yes,09:00,No
+99,85.0,Female,Dental,Mon,Morning,38,7.2,1,0,Yes,09:00,No
+100,78.0,Male,Cardiology,Wed,Morning,8,6.5,5,0,Yes,09:00,No
+101,16.0,Male,General,Wed,Morning,49,2.8,11,6,Yes,,Yes
+102,22.0,Male,Dental,Mon,Afternoon,11,,0,0,No,09:00,No
+103,50.0,Female,Dental,Wed,Afternoon,48,5.8,1,0,Yes,09:00,No
+104,37.0,Male,General,Mon,Evening,0,12.4,2,1,Yes,09:00,No
+105,41.0,Male,Dental,Thu,Evening,47,,7,1,No,09:00,No
+106,33.0,Male,General,Wed,Afternoon,47,,2,0,Yes,,Yes
+107,60.0,Male,Dental,Thu,Morning,46,12.2,2,0,Yes,09:00,No
+108,80.0,Male,Dental,Wed,Evening,39,10.2,0,0,Yes,09:00,No
+109,82.0,Female,General,Thu,Evening,28,8.0,2,0,Yes,,Yes
+110,41.0,Male,Dental,Thu,Afternoon,42,3.8,2,1,No,09:00,No
+111,74.0,M,General,Mon,Morning,16,7.6,2,1,Yes,09:00,No
+112,62.0,Male,Cardiology,Wed,Afternoon,46,3.3,1,0,Yes,09:00,No
+113,18.0,Female,Dental,Thu,Afternoon,33,6.2,5,0,Yes,09:00,No
+114,71.0,M,Cardiology,Wed,Evening,27,5.6,2,2,Yes,,Yes
+115,32.0,Female,pediatrics ,Tue,Afternoon,30,5.9,2,1,No,09:00,No
+116,56.0,Female,pediatrics ,Fri,Afternoon,34,2.2,3,1,Yes,09:00,No
+117,65.0,Female,pediatrics ,Mon,Afternoon,2,0.2,2,0,No,09:00,No
+118,84.0,Female,General,Fri,Afternoon,8,4.8,3,1,No,09:00,No
+119,85.0,Female,General,Thu,Morning,14,14.2,0,0,No,09:00,No
+120,72.0,Female,General,Tue,Morning,6,7.1,0,0,No,09:00,No
+121,46.0, female,Dental,Mon,Evening,26,13.5,0,0,No,09:00,No
+122,36.0,Female,Cardiology,Fri,Afternoon,40,3.3,2,2,No,,Yes
+123,40.0,Male,Dental,Wed,Evening,39,4.6,1,0,No,09:00,No
+124,85.0,Male,Cardiology,Fri,Afternoon,28,,7,0,Yes,,Yes
+125,19.0,Male,General,Fri,Evening,51,3.4,2,0,Yes,,Yes
+126,47.0,Female,Dental,Mon,Morning,33,9.9,0,0,Yes,09:00,No
+127,61.0,Female,Dental,Thu,Morning,4,9.9,1,0,No,09:00,No
+128,,Male,Dental,Tue,Afternoon,45,9.2,4,3,No,,Yes
+129,57.0,Male,Cardiology,Fri,Evening,34,10.0,2,0,Yes,09:00,No
+130,24.0,Male,Dental,Tue,Morning,38,3.4,1,0,Yes,09:00,No
+131,25.0,Female,pediatrics ,Mon,Afternoon,33,5.0,2,0,Yes,,Yes
+132,56.0,Male,Dental,Thu,Morning,33,0.4,0,0,No,09:00,No
+133,1.0,Male,pediatrics ,Wed,Evening,5,17.5,1,0,No,09:00,No
+134,14.0,Male,Cardiology,Wed,Afternoon,33,10.0,3,0,No,09:00,No
+135,41.0,Male,General,Tue,Afternoon,47,3.9,4,1,Yes,09:00,No
+136,52.0,Male,pediatrics ,Wed,Morning,18,3.3,2,1,Yes,09:00,No
+137,10.0,Male,Cardiology,Fri,Morning,36,14.3,1,1,Yes,09:00,No
+138,,Male,General,Thu,Afternoon,1,3.6,2,0,No,09:00,No
+139,28.0,Male,General,Fri,Afternoon,20,3.9,6,0,No,09:00,No
+140,,Male,Cardiology,Tue,Evening,26,2.7,0,0,No,09:00,No
+141,27.0,Female,General,Fri,Morning,58,11.3,2,1,Yes,09:00,No
+142,1.0,Male,Dental,Tue,Morning,12,13.4,3,1,Yes,09:00,No
+143,48.0,Male,Dental,Fri,Morning,16,5.6,1,0,No,09:00,No
+144,76.0,Female,Cardiology,Fri,Morning,24,13.4,2,0,Yes,09:00,No
+145,53.0,Female,General,Mon,Morning,59,8.6,1,0,No,09:00,No
+146,33.0,Male,General,Fri,Afternoon,51,,4,3,Yes,,Yes
+147,43.0,Male,pediatrics ,Thu,Morning,2,16.7,2,0,Yes,09:00,No
+148,13.0,Female,Cardiology,Thu,Morning,14,2.7,3,1,No,09:00,No
+149,22.0,Female,General,Wed,Evening,49,5.9,2,0,Yes,09:00,No
+150,250.0,Female,Dental,Tue,Afternoon,3,5.6,1,0,Yes,09:00,No
+151,53.0,M,pediatrics ,Fri,Evening,51,4.9,5,1,No,09:00,No
+152,44.0,Male,General,Mon,Evening,16,1.0,5,2,Yes,09:00,No
+153,86.0,Male,pediatrics ,Fri,Morning,55,23.2,5,1,Yes,,Yes
+154,57.0,Female,Dental,Tue,Afternoon,17,1.1,4,1,No,09:00,No
+155,3.0,Male,Cardiology,Thu,Evening,26,17.4,2,1,Yes,,Yes
+156,47.0,Male,pediatrics ,Wed,Afternoon,39,3.2,1,0,Yes,09:00,No
+157,52.0,M,Cardiology,Tue,Evening,7,4.2,2,0,Yes,,Yes
+158,4.0,Female,Dental,Tue,Evening,33,16.2,2,0,Yes,09:00,No
+159,35.0,Female,General,Tue,Afternoon,30,9.3,1,0,Yes,09:00,No
+160,78.0,Male,General,Fri,Morning,47,1.9,3,1,No,09:00,No
+161,32.0,Female,pediatrics ,Thu,Afternoon,59,1.9,2,1,Yes,09:00,No
+162,41.0,Male,pediatrics ,Thu,Evening,39,8.4,2,1,Yes,09:00,No
+163,20.0,Male,General,Thu,Afternoon,24,2.7,4,1,Yes,,Yes
+164,7.0,Female,General,Wed,Evening,24,9.6,2,0,Yes,,Yes
+165,29.0,Female,Dental,Fri,Afternoon,25,10.3,2,1,No,09:00,No
+166,,Male,pediatrics ,Tue,Afternoon,48,3.5,2,0,Yes,09:00,No
+167,88.0,Male,Dental,Fri,Evening,19,4.4,4,2,Yes,09:00,No
+168,59.0,Female,Dental,Tue,Morning,10,8.6,0,0,Yes,09:00,No
+169,74.0,Female,Cardiology,Tue,Afternoon,20,3.4,3,3,Yes,09:00,No
+170,58.0,Male,General,Wed,Morning,1,7.1,3,1,Yes,09:00,No
+171,59.0,Female,pediatrics ,Thu,Afternoon,6,27.7,5,1,No,09:00,No
+172,38.0,Male,pediatrics ,Thu,Evening,5,8.9,2,1,No,,Yes
+173,6.0,Male,Cardiology,Thu,Evening,46,4.9,3,1,Yes,09:00,No
+174,37.0,Female,Dental,Mon,Morning,43,24.7,1,0,No,,Yes
+175,77.0,Male,General,Mon,Evening,41,11.9,4,1,Yes,,Yes
+176,48.0,Male,Cardiology,Fri,Evening,27,2.7,3,1,Yes,,Yes
+177,68.0,Female,General,Fri,Evening,43,3.2,1,0,No,09:00,No
+178,5.0,Male,Cardiology,Mon,Afternoon,9,1.3,0,0,No,09:00,No
+179,18.0, female,General,Fri,Morning,54,8.4,3,0,Yes,,Yes
+180,27.0,Male,Dental,Tue,Afternoon,30,0.8,1,0,No,09:00,No
+181,32.0,Female,General,Fri,Evening,56,24.7,2,1,Yes,,Yes
+182,88.0,Male,Dental,Fri,Afternoon,9,5.4,4,1,No,09:00,No
+183,42.0,Female,Dental,Thu,Afternoon,29,12.4,3,0,No,09:00,No
+184,59.0,Male,pediatrics ,Mon,Morning,41,5.0,2,0,No,,Yes
+185,58.0,Male,General,Thu,Afternoon,29,,5,2,No,09:00,No
+186,38.0,Female,Cardiology,Mon,Afternoon,26,6.0,2,1,No,09:00,No
+187,87.0,Female,General,Tue,Afternoon,9,6.9,1,0,No,09:00,No
+188,20.0, female,Dental,Thu,Evening,22,,1,0,No,09:00,No
+189,4.0,Female,General,Mon,Morning,14,20.1,3,0,Yes,09:00,No
+190,67.0,Male,Dental,Tue,Morning,18,19.1,4,2,Yes,,Yes
+191,59.0,Male,pediatrics ,Thu,Evening,41,41.8,3,0,Yes,09:00,No
+192,24.0,Male,Dental,Mon,Evening,37,3.7,3,2,No,09:00,No
+193,78.0,Female,General,Tue,Morning,36,8.9,2,0,Yes,09:00,No
+194,15.0,Female,Cardiology,Mon,Evening,21,3.8,1,1,Yes,09:00,No
+195,23.0,Female,Dental,Thu,Morning,57,14.7,4,1,No,,Yes
+196,14.0,Male,Cardiology,Mon,Morning,5,2.8,2,1,Yes,09:00,No
+197,17.0,M,Cardiology,Tue,Morning,20,15.2,1,0,No,09:00,No
+198,65.0,Male,pediatrics ,Wed,Afternoon,7,7.8,3,1,No,09:00,No
+199,,Female,pediatrics ,Tue,Morning,20,6.3,4,0,Yes,09:00,No
+200,,Female,Cardiology,Tue,Morning,57,6.8,2,2,Yes,09:00,No
+201,77.0,Female,Cardiology,Fri,Evening,21,2.4,4,0,Yes,09:00,No
+202,7.0,M,General,Thu,Afternoon,54,2.6,1,0,Yes,09:00,No
+203,56.0,Female,Cardiology,Mon,Afternoon,29,7.9,3,1,Yes,,Yes
+204,11.0,Female,Dental,Fri,Evening,41,7.8,4,0,Yes,09:00,No
+205,86.0,Male,Dental,Wed,Morning,27,3.9,7,4,Yes,09:00,No
+206,57.0,Male,Cardiology,Mon,Evening,15,5.4,4,2,Yes,09:00,No
+207,68.0,Female,General,Fri,Afternoon,45,9.5,4,0,No,,Yes
+208,51.0,Male,General,Tue,Evening,58,3.4,1,0,No,,Yes
+209,35.0,Female,General,Tue,Evening,15,1.1,3,1,Yes,09:00,No
+210,62.0,Female,General,Mon,Morning,46,17.9,2,0,No,09:00,No
+211,,Female,General,Fri,Morning,15,8.3,4,1,Yes,,Yes
+212,16.0,Female,Dental,Tue,Afternoon,43,4.5,0,0,Yes,09:00,No
+213,250.0,M,pediatrics ,Wed,Afternoon,47,3.8,3,2,Yes,,Yes
+214,65.0,Male,pediatrics ,Tue,Morning,26,,1,0,Yes,,Yes
+215,8.0,Male,Dental,Fri,Morning,44,14.6,0,0,Yes,09:00,No
+216,84.0,Female,Cardiology,Thu,Evening,16,2.0,4,2,Yes,,Yes
+217,17.0,Male,pediatrics ,Wed,Evening,4,8.9,6,1,Yes,09:00,No
+218,54.0,M,General,Tue,Morning,5,8.9,0,0,Yes,09:00,No
+219,,Female,Dental,Thu,Evening,26,11.5,2,1,No,,Yes
+220,18.0,M,pediatrics ,Wed,Morning,54,4.9,5,0,No,,Yes
+221,58.0,Male,Dental,Fri,Afternoon,7,16.9,2,0,No,09:00,No
+222,61.0,Male,Cardiology,Thu,Morning,27,11.7,5,3,No,,Yes
+223,62.0,Female,Dental,Mon,Afternoon,42,4.8,2,0,No,09:00,No
+224,31.0,Male,pediatrics ,Fri,Morning,12,3.6,3,1,Yes,09:00,No
+225,73.0,Male,General,Mon,Morning,43,6.0,4,2,Yes,09:00,No
+226,5.0, female,Dental,Tue,Morning,18,4.6,1,1,Yes,09:00,No
+227,77.0,Male,General,Wed,Morning,48,3.1,2,0,Yes,09:00,No
+228,27.0,Female,General,Tue,Morning,34,7.1,3,1,No,09:00,No
+229,56.0, female,pediatrics ,Fri,Afternoon,32,5.4,2,1,Yes,09:00,No
+230,81.0,Male,Cardiology,Fri,Evening,10,19.6,4,2,No,09:00,No
+231,23.0,Male,General,Mon,Morning,27,4.6,1,0,No,09:00,No
+232,37.0,Female,Cardiology,Tue,Evening,51,3.6,3,2,Yes,,Yes
+233,74.0,Female,General,Tue,Afternoon,1,6.7,3,0,No,09:00,No
+234,77.0,Female,pediatrics ,Thu,Morning,45,8.1,3,0,Yes,09:00,No
+235,21.0,Female,pediatrics ,Wed,Morning,29,8.6,3,0,Yes,09:00,No
+236,,M,General,Thu,Evening,43,8.5,5,1,Yes,09:00,No
+237,30.0,Female,General,Mon,Morning,39,6.9,3,2,Yes,09:00,No
+238,47.0,Male,pediatrics ,Wed,Afternoon,25,6.5,3,0,No,09:00,No
+239,34.0,Male,pediatrics ,Tue,Morning,18,10.4,0,0,Yes,09:00,No
+240,1.0,Male,pediatrics ,Tue,Evening,37,2.9,3,2,Yes,09:00,No
+241,83.0,Female,Dental,Thu,Evening,8,3.6,1,1,Yes,09:00,No
+242,57.0,Male,pediatrics ,Mon,Morning,35,1.5,3,1,Yes,09:00,No
+243,42.0,Male,Cardiology,Mon,Morning,5,2.9,2,0,No,,Yes
+244,10.0,Male,pediatrics ,Wed,Afternoon,38,13.7,1,0,No,09:00,No
+245,7.0,Female,pediatrics ,Thu,Afternoon,37,10.1,1,0,Yes,09:00,No
+246,43.0,Male,General,Wed,Afternoon,5,21.4,1,0,No,09:00,No
+247,58.0,Female,General,Mon,Afternoon,45,18.1,1,0,Yes,,Yes
+248,24.0,Male,Dental,Thu,Morning,24,10.1,1,0,Yes,09:00,No
+249,67.0,Female,pediatrics ,Tue,Morning,47,7.5,1,1,No,09:00,No
+250,35.0,Female,pediatrics ,Thu,Afternoon,2,6.8,3,1,Yes,09:00,No
+251,1.0,Male,General,Tue,Evening,10,0.7,1,0,Yes,,Yes
+252,48.0,Female,Cardiology,Fri,Evening,29,6.3,1,0,Yes,09:00,No
+253,17.0, female,pediatrics ,Tue,Afternoon,11,4.2,4,2,Yes,,Yes
+254,2.0,Male,General,Fri,Evening,19,3.0,2,1,No,09:00,No
+255,12.0,Female,Dental,Tue,Afternoon,39,9.0,3,0,Yes,09:00,No
+256,26.0,Female,Cardiology,Thu,Afternoon,8,5.7,3,1,Yes,09:00,No
+257,46.0,Female,General,Wed,Afternoon,40,7.1,1,1,Yes,09:00,No
+258,89.0,Male,General,Mon,Afternoon,6,2.6,2,1,No,09:00,No
+259,20.0,Male,Dental,Mon,Morning,10,12.0,5,0,No,09:00,No
+260,,Female,pediatrics ,Wed,Evening,35,4.6,0,0,No,,Yes
+261,18.0,Male,General,Mon,Morning,47,8.7,3,0,No,,Yes
+262,29.0,Female,Cardiology,Thu,Morning,10,4.9,5,1,No,09:00,No
+263,19.0,Male,General,Mon,Afternoon,17,0.6,4,0,No,09:00,No
+264,29.0,Male,Dental,Wed,Morning,55,9.3,4,0,No,,Yes
+265,87.0,Female,pediatrics ,Tue,Morning,59,6.0,1,0,Yes,09:00,No
+266,34.0,Male,pediatrics ,Mon,Afternoon,34,1.4,4,1,Yes,09:00,No
+267,57.0,Female,Cardiology,Tue,Morning,26,2.4,4,1,Yes,09:00,No
+268,61.0,Male,Cardiology,Wed,Morning,20,12.3,2,1,Yes,09:00,No
+269,12.0,Male,Cardiology,Tue,Afternoon,36,1.5,2,0,Yes,,Yes
+270,23.0,M,pediatrics ,Tue,Afternoon,35,4.5,5,3,No,,Yes
+271,37.0,Female,Cardiology,Tue,Evening,17,22.6,2,0,No,,Yes
+272,41.0,Male,General,Tue,Morning,1,9.4,3,1,Yes,09:00,No
+273,2.0,Female,pediatrics ,Wed,Evening,9,11.1,4,1,Yes,09:00,No
+274,,Male,General,Fri,Afternoon,57,5.3,3,1,Yes,09:00,No
+275,27.0,Female,pediatrics ,Wed,Afternoon,25,1.3,5,1,No,,Yes
+276,29.0,Male,General,Wed,Evening,28,7.7,3,0,Yes,09:00,No
+277,54.0,Female,Dental,Thu,Morning,28,2.5,2,1,Yes,,Yes
+278,85.0,M,Cardiology,Wed,Evening,46,2.3,2,0,Yes,09:00,No
+279,77.0, female,Dental,Fri,Morning,3,7.0,2,0,No,09:00,No
+280,88.0,Female,Cardiology,Wed,Afternoon,4,2.7,2,2,Yes,09:00,No
+281,37.0,Male,Cardiology,Tue,Morning,16,6.4,1,0,No,,Yes
+282,,Male,Cardiology,Wed,Afternoon,29,3.7,3,0,No,09:00,No
+283,20.0,Female,pediatrics ,Thu,Evening,40,6.3,2,0,Yes,09:00,No
+284,250.0,Male,General,Tue,Evening,29,4.3,0,0,No,09:00,No
+285,27.0,Male,General,Tue,Evening,26,6.4,4,1,No,,Yes
+286,19.0,Male,General,Wed,Evening,56,17.1,5,0,No,09:00,No
+287,14.0,Female,Dental,Fri,Afternoon,9,,5,0,Yes,09:00,No
+288,17.0,Male,Dental,Tue,Afternoon,34,5.9,1,0,No,09:00,No
+289,59.0,Female,Dental,Wed,Evening,32,15.3,5,2,No,09:00,No
+290,44.0,Male,General,Thu,Morning,28,8.7,1,1,Yes,09:00,No
+291,4.0,Female,pediatrics ,Thu,Evening,48,14.6,1,0,Yes,09:00,No
+292,51.0,Female,pediatrics ,Mon,Afternoon,16,1.7,6,1,No,09:00,No
+293,75.0,Female,pediatrics ,Tue,Afternoon,57,2.7,2,0,No,09:00,No
+294,38.0,Female,pediatrics ,Fri,Afternoon,19,7.6,5,1,No,,Yes
+295,29.0,Male,Cardiology,Fri,Evening,32,5.7,4,1,No,09:00,No
+296,25.0,Male,Dental,Thu,Evening,31,6.4,2,0,Yes,,Yes
+297,34.0,Male,Cardiology,Mon,Morning,50,9.8,1,0,Yes,09:00,No
+298,25.0,Male,Dental,Wed,Evening,26,7.6,3,0,No,09:00,No
+299,83.0,Female,Cardiology,Mon,Evening,17,12.1,4,0,Yes,09:00,No
+300,89.0,Female,Dental,Tue,Evening,1,11.8,1,0,Yes,09:00,No
+301,,Male,pediatrics ,Fri,Evening,21,2.8,3,1,No,09:00,No
+302,83.0,Male,Dental,Tue,Evening,49,0.6,3,0,Yes,09:00,No
+303,,Male,pediatrics ,Mon,Morning,0,,2,0,Yes,09:00,No
+304,7.0,Female,pediatrics ,Thu,Afternoon,53,2.5,1,0,Yes,09:00,No
+305,44.0,Male,General,Thu,Evening,32,6.8,3,0,Yes,09:00,No
+306,59.0,Female,pediatrics ,Thu,Evening,8,6.7,3,1,Yes,09:00,No
+307,38.0,Male,pediatrics ,Fri,Afternoon,18,5.5,6,2,Yes,09:00,No
+308,41.0,Female,Cardiology,Thu,Evening,33,9.0,4,0,Yes,,Yes
+309,44.0,Male,Dental,Thu,Evening,18,29.3,2,0,Yes,,Yes
+310,62.0,Female,Dental,Fri,Morning,6,5.4,3,1,No,09:00,No
+311,27.0,Male,pediatrics ,Tue,Evening,39,7.8,5,2,No,09:00,No
+312,54.0,Female,pediatrics ,Wed,Afternoon,40,6.4,3,0,No,09:00,No
+313,22.0,Male,General,Wed,Afternoon,7,4.0,3,1,No,09:00,No
+314,80.0,Female,General,Thu,Morning,16,9.9,1,0,Yes,09:00,No
+315,8.0,Male,General,Wed,Evening,14,5.2,2,0,No,09:00,No
+316,6.0,Female,Dental,Wed,Morning,39,3.3,4,1,No,,Yes
+317,4.0,Female,pediatrics ,Mon,Afternoon,43,3.5,5,1,Yes,09:00,No
+318,,Male,Dental,Thu,Morning,43,12.4,2,1,Yes,,Yes
+319,54.0,Female,General,Mon,Evening,56,9.7,4,0,No,09:00,No
+320,88.0,Female,Dental,Wed,Afternoon,46,4.3,4,1,No,,Yes
+321,41.0,Male,Cardiology,Wed,Morning,19,8.9,4,0,Yes,09:00,No
+322,17.0,Male,Cardiology,Thu,Morning,6,6.5,3,1,Yes,09:00,No
+323,33.0,Male,pediatrics ,Wed,Evening,36,7.9,2,0,Yes,09:00,No
+324,12.0,Female,Cardiology,Mon,Morning,54,3.9,8,0,Yes,09:00,No
+325,43.0,Male,Dental,Wed,Evening,58,2.6,2,0,No,09:00,No
+326,65.0,Male,General,Tue,Morning,13,5.1,4,1,No,,Yes
+327,4.0,Female,Cardiology,Tue,Evening,14,3.0,4,0,Yes,09:00,No
+328,70.0,Male,Dental,Tue,Afternoon,2,2.8,3,0,No,09:00,No
+329,21.0,Female,Dental,Mon,Morning,8,1.8,1,0,No,09:00,No
+330,60.0,Male,pediatrics ,Fri,Evening,33,0.6,7,2,No,09:00,No
+331,73.0,Male,Cardiology,Tue,Morning,32,4.4,4,0,Yes,,Yes
+332,70.0,Female,pediatrics ,Wed,Evening,22,14.0,0,0,No,09:00,No
+333,60.0,Female,pediatrics ,Fri,Afternoon,18,11.7,3,0,No,09:00,No
+334,62.0,Female,Cardiology,Tue,Afternoon,49,18.8,1,1,No,,Yes
+335,17.0,Female,General,Fri,Morning,27,2.7,3,1,Yes,09:00,No
+336,13.0,Male,Cardiology,Wed,Morning,48,10.3,1,0,Yes,,Yes
+337,34.0,Male,Dental,Fri,Morning,57,5.8,1,0,No,,Yes
+338,55.0,Male,pediatrics ,Wed,Evening,19,3.5,3,0,Yes,,Yes
+339,56.0,Female,Dental,Mon,Morning,12,12.9,1,0,No,,Yes
+340,70.0,Male,Dental,Fri,Morning,57,5.9,8,0,Yes,09:00,No
+341,28.0,Female,General,Fri,Morning,38,1.1,3,1,No,09:00,No
+342,78.0,Female,Dental,Fri,Evening,17,11.6,1,0,Yes,09:00,No
+343,40.0, female,pediatrics ,Mon,Evening,37,8.4,4,1,Yes,09:00,No
+344,22.0,Male,Cardiology,Fri,Evening,30,7.1,2,0,Yes,09:00,No
+345,66.0,Male,pediatrics ,Tue,Morning,54,2.2,6,2,Yes,,Yes
+346,12.0,M,General,Fri,Afternoon,15,7.7,3,1,Yes,09:00,No
+347,37.0,Female,pediatrics ,Fri,Evening,59,17.1,4,1,Yes,09:00,No
+348,70.0, female,pediatrics ,Mon,Morning,56,8.3,4,1,Yes,09:00,No
+349,69.0,Male,Dental,Tue,Evening,10,1.5,5,0,No,09:00,No
+350,23.0,Male,Dental,Tue,Morning,9,8.7,1,0,No,09:00,No
+351,15.0,Female,pediatrics ,Tue,Evening,31,8.3,5,1,No,09:00,No
+352,3.0,Female,Cardiology,Wed,Afternoon,2,10.9,0,0,Yes,09:00,No
+353,8.0,Female,General,Wed,Evening,17,8.2,4,2,No,,Yes
+354,74.0,Female,pediatrics ,Thu,Afternoon,26,2.8,0,0,No,,Yes
+355,70.0,Female,General,Thu,Evening,58,6.8,1,0,Yes,09:00,No
+356,46.0,Male,Dental,Tue,Evening,59,5.2,3,1,No,09:00,No
+357,51.0,Male,Cardiology,Mon,Morning,9,7.4,7,1,No,09:00,No
+358,30.0,Female,pediatrics ,Thu,Afternoon,53,13.2,3,1,Yes,,Yes
+359,18.0,Male,pediatrics ,Mon,Afternoon,5,3.7,1,0,Yes,09:00,No
+360,2.0, female,Cardiology,Mon,Afternoon,44,20.7,3,1,Yes,09:00,No
+361,60.0,Male,Dental,Thu,Evening,50,8.7,1,0,Yes,09:00,No
+362,4.0,Male,Cardiology,Tue,Morning,53,,4,3,No,,Yes
+363,10.0,Male,Cardiology,Mon,Morning,13,10.6,3,1,No,,Yes
+364,71.0,Female,pediatrics ,Tue,Afternoon,53,8.5,0,0,No,,Yes
+365,52.0,Female,Cardiology,Wed,Evening,6,9.6,1,0,Yes,09:00,No
+366,44.0, female,pediatrics ,Fri,Morning,31,0.1,5,1,Yes,09:00,No
+367,20.0,Male,Dental,Fri,Afternoon,28,10.6,4,2,No,,Yes
+368,14.0,Male,pediatrics ,Thu,Evening,18,3.0,2,0,Yes,09:00,No
+369,42.0,M,Dental,Fri,Afternoon,1,6.2,4,0,No,09:00,No
+370,32.0,Female,pediatrics ,Wed,Afternoon,46,,2,0,No,09:00,No
+371,48.0,Female,Cardiology,Wed,Afternoon,20,13.6,4,0,Yes,,Yes
+372,15.0,Male,Cardiology,Fri,Evening,39,3.0,3,2,No,,Yes
+373,21.0,Female,Cardiology,Tue,Evening,24,4.5,1,0,Yes,09:00,No
+374,11.0,Male,General,Fri,Afternoon,22,5.0,3,1,Yes,09:00,No
+375,38.0,Male,General,Fri,Afternoon,53,7.5,1,0,Yes,,Yes
+376,25.0,Male,Cardiology,Tue,Morning,5,5.3,3,0,Yes,,Yes
+377,20.0,Female,pediatrics ,Thu,Afternoon,44,9.6,4,1,Yes,,Yes
+378,49.0,Male,pediatrics ,Thu,Evening,44,1.2,6,1,No,,Yes
+379,45.0,Female,Dental,Thu,Afternoon,22,5.8,4,1,No,,Yes
+380,19.0,Male,Cardiology,Tue,Evening,15,18.3,1,0,Yes,09:00,No
+381,63.0,Female,Dental,Fri,Afternoon,0,5.3,4,0,No,09:00,No
+382,31.0,Male,pediatrics ,Wed,Evening,56,8.7,3,0,No,09:00,No
+383,31.0,Female,General,Mon,Evening,56,12.2,1,0,Yes,09:00,No
+384,43.0,Female,pediatrics ,Mon,Afternoon,14,8.5,6,0,Yes,09:00,No
+385,13.0,Male,pediatrics ,Thu,Evening,1,22.0,3,0,Yes,09:00,No
+386,38.0,Female,pediatrics ,Wed,Evening,7,6.9,3,0,No,09:00,No
+387,52.0,Female,General,Mon,Morning,4,10.0,4,1,No,09:00,No
+388,12.0,Male,pediatrics ,Wed,Morning,49,7.7,3,2,Yes,09:00,No
+389,51.0,Male,Dental,Wed,Evening,53,15.9,5,2,No,,Yes
+390,4.0,Female,Dental,Mon,Afternoon,9,4.7,0,0,Yes,09:00,No
+391,54.0,Male,General,Tue,Morning,44,23.1,3,0,No,09:00,No
+392,4.0,Male,Cardiology,Wed,Evening,10,3.8,2,0,No,09:00,No
+393,16.0,Male,Cardiology,Thu,Afternoon,22,19.4,3,0,No,,Yes
+394,32.0,Female,pediatrics ,Thu,Morning,35,2.7,7,2,Yes,09:00,No
+395,55.0,Female,Cardiology,Mon,Morning,43,10.2,4,1,Yes,09:00,No
+396,64.0, female,General,Thu,Evening,52,6.5,5,1,No,09:00,No
+397,42.0,Female,pediatrics ,Fri,Evening,2,12.1,4,2,Yes,09:00,No
+398,12.0,Female,General,Mon,Afternoon,11,8.9,2,0,Yes,09:00,No
+399,35.0,Male,pediatrics ,Fri,Evening,16,11.6,1,1,Yes,09:00,No
+400,71.0,Female,pediatrics ,Mon,Morning,18,2.6,1,0,No,,Yes
+401,9.0,Male,Cardiology,Thu,Evening,59,1.4,5,1,Yes,09:00,No
+402,64.0,Female,Dental,Tue,Morning,46,2.2,2,0,No,09:00,No
+403,35.0,Male,pediatrics ,Thu,Afternoon,19,2.2,3,0,No,09:00,No
+404,1.0,M,Dental,Fri,Evening,58,2.6,2,0,No,,Yes
+405,62.0,M,Dental,Fri,Afternoon,29,4.0,4,1,No,09:00,No
+406,3.0, female,General,Fri,Evening,30,4.0,1,0,Yes,09:00,No
+407,33.0,Male,Dental,Fri,Afternoon,26,6.6,3,0,No,,Yes
+408,18.0,Female,Dental,Tue,Morning,8,3.2,1,1,No,,Yes
+409,52.0,M,Dental,Wed,Morning,56,3.4,2,2,No,,Yes
+410,5.0, female,pediatrics ,Thu,Morning,0,5.5,5,3,No,,Yes
+411,9.0,Male,pediatrics ,Mon,Morning,10,13.2,4,1,No,09:00,No
+412,48.0,Female,Dental,Wed,Morning,13,4.6,2,0,No,09:00,No
+413,89.0,Female,Cardiology,Wed,Evening,16,6.2,4,3,No,,Yes
+414,,Male,Cardiology,Fri,Morning,7,7.0,2,0,Yes,09:00,No
+415,42.0,Male,General,Mon,Morning,1,2.9,3,0,Yes,09:00,No
+416,72.0,Female,Dental,Mon,Evening,40,5.0,1,0,Yes,09:00,No
+417,26.0,Female,Cardiology,Mon,Afternoon,58,,0,0,No,09:00,No
+418,44.0,Male,pediatrics ,Wed,Morning,7,12.4,5,0,Yes,09:00,No
+419,75.0,Female,pediatrics ,Wed,Evening,17,11.7,6,0,Yes,09:00,No
+420,65.0, female,pediatrics ,Wed,Morning,30,3.4,2,1,No,09:00,No
+421,27.0,Female,pediatrics ,Tue,Evening,55,6.2,4,2,Yes,,Yes
+422,67.0,Female,Cardiology,Tue,Morning,41,10.0,3,0,No,,Yes
+423,61.0,Female,Cardiology,Wed,Afternoon,45,8.2,1,0,No,09:00,No
+424,46.0,Male,Dental,Mon,Afternoon,34,8.8,2,1,Yes,,Yes
+425,40.0,Male,Cardiology,Thu,Afternoon,25,2.9,4,0,Yes,09:00,No
+426,83.0,Female,Cardiology,Mon,Evening,11,19.0,3,2,No,,Yes
+427,78.0,Female,Dental,Thu,Afternoon,51,3.9,1,0,No,09:00,No
+428,89.0,Female,Cardiology,Wed,Afternoon,48,3.8,4,0,No,09:00,No
+429,61.0,Female,pediatrics ,Fri,Morning,1,2.0,2,0,No,09:00,No
+430,32.0,Male,General,Thu,Afternoon,42,5.7,3,0,Yes,09:00,No
+431,10.0,Female,Cardiology,Wed,Evening,5,14.2,3,1,No,,Yes
+432,12.0,Male,Dental,Thu,Evening,44,,1,0,Yes,,Yes
+433,85.0,Female,pediatrics ,Mon,Afternoon,49,6.1,5,1,Yes,09:00,No
+434,33.0,Female,Dental,Mon,Afternoon,7,11.1,4,1,No,09:00,No
+435,10.0,Female,General,Wed,Afternoon,26,13.9,4,2,Yes,,Yes
+436,20.0,Female,Cardiology,Fri,Evening,7,11.7,2,0,No,09:00,No
+437,2.0,Female,pediatrics ,Fri,Evening,34,1.0,1,0,No,09:00,No
+438,48.0,Female,Cardiology,Tue,Afternoon,55,11.2,0,0,Yes,,Yes
+439,53.0,Female,Cardiology,Tue,Evening,4,9.1,1,1,No,09:00,No
+440,34.0,M,General,Fri,Morning,23,3.3,1,1,No,09:00,No
+441,67.0,Female,Dental,Wed,Evening,58,9.1,2,0,Yes,09:00,No
+442,43.0,Female,General,Mon,Evening,18,14.2,2,0,No,09:00,No
+443,86.0,Female,Cardiology,Tue,Evening,7,4.1,3,1,Yes,09:00,No
+444,,Male,Dental,Fri,Afternoon,29,12.2,1,0,No,09:00,No
+445,7.0, female,pediatrics ,Fri,Evening,30,8.3,3,0,Yes,09:00,No
+446,25.0,Male,General,Fri,Afternoon,39,0.2,3,1,No,,Yes
+447,68.0,Male,Cardiology,Mon,Evening,18,6.4,3,1,No,09:00,No
+448,48.0,Male,General,Fri,Morning,57,8.0,1,0,No,09:00,No
+449,68.0,Female,Cardiology,Mon,Afternoon,31,5.1,1,0,Yes,09:00,No
+450,30.0,Male,pediatrics ,Fri,Afternoon,17,8.5,2,0,No,,Yes
+451,4.0,Male,Cardiology,Fri,Evening,57,5.9,6,0,Yes,09:00,No
+452,70.0,Female,Cardiology,Tue,Evening,55,26.2,2,0,Yes,09:00,No
+453,70.0,Female,Cardiology,Mon,Evening,29,4.9,2,1,No,,Yes
+454,57.0,Female,pediatrics ,Thu,Morning,1,3.4,3,0,No,09:00,No
+455,36.0,Female,Dental,Mon,Afternoon,35,11.8,3,0,No,,Yes
+456,1.0,Male,Dental,Wed,Morning,33,5.4,0,0,Yes,09:00,No
+457,65.0,Female,pediatrics ,Tue,Evening,8,6.1,4,1,No,09:00,No
+458,59.0,Male,Dental,Wed,Morning,38,5.7,1,1,No,,Yes
+459,60.0,M,Dental,Fri,Afternoon,50,11.4,3,1,No,09:00,No
+460,16.0,Female,Dental,Fri,Afternoon,6,2.6,4,1,Yes,09:00,No
+461,66.0,Female,Dental,Wed,Evening,43,12.2,0,0,No,09:00,No
+462,65.0,Male,General,Tue,Evening,8,9.6,3,1,No,09:00,No
+463,77.0,Male,Cardiology,Fri,Evening,44,20.8,6,1,No,,Yes
+464,51.0,Female,pediatrics ,Wed,Afternoon,25,7.6,4,1,Yes,09:00,No
+465,66.0,Female,General,Mon,Morning,0,2.8,1,1,Yes,09:00,No
+466,36.0,Male,pediatrics ,Fri,Evening,57,7.6,1,1,Yes,,Yes
+467,63.0, female,Dental,Fri,Morning,9,8.3,2,1,No,09:00,No
+468,62.0,Female,Cardiology,Tue,Afternoon,35,15.0,4,0,Yes,09:00,No
+469,70.0,Female,General,Mon,Afternoon,10,2.8,5,1,Yes,09:00,No
+470,77.0,M,pediatrics ,Mon,Afternoon,55,1.5,2,1,No,09:00,No
+471,1.0,Female,General,Wed,Evening,44,7.8,0,0,Yes,09:00,No
+472,70.0,Female,Dental,Tue,Morning,48,21.4,3,1,No,,Yes
+473,71.0,Male,General,Thu,Afternoon,25,10.6,3,0,No,09:00,No
+474,49.0,Female,pediatrics ,Thu,Morning,28,11.1,2,1,Yes,09:00,No
+475,47.0,Female,General,Mon,Evening,38,1.9,4,1,Yes,,Yes
+476,65.0,Male,pediatrics ,Fri,Evening,47,6.8,1,0,No,,Yes
+477,41.0,Male,Dental,Mon,Afternoon,50,15.2,2,1,Yes,,Yes
+478,37.0,Male,General,Mon,Morning,1,8.4,3,0,No,09:00,No
+479,72.0,Female,Dental,Thu,Morning,39,1.4,3,0,Yes,09:00,No
+480,71.0,Male,pediatrics ,Thu,Morning,6,6.7,2,0,Yes,09:00,No
+481,19.0,Male,General,Fri,Afternoon,17,10.1,3,2,Yes,,Yes
+482,74.0,Male,pediatrics ,Wed,Evening,49,6.2,3,0,No,09:00,No
+483,30.0,Male,pediatrics ,Wed,Morning,15,3.1,2,0,Yes,09:00,No
+484,13.0,Male,Dental,Thu,Afternoon,47,12.1,1,0,Yes,09:00,No
+485,79.0,Male,Cardiology,Thu,Afternoon,27,4.7,1,0,Yes,09:00,No
+486,22.0,Male,General,Thu,Morning,13,9.0,2,0,Yes,09:00,No
+487,19.0,Female,Cardiology,Tue,Afternoon,20,6.6,1,0,Yes,,Yes
+488,25.0, female,pediatrics ,Fri,Evening,31,4.6,3,0,No,09:00,No
+489,44.0,Male,Dental,Tue,Evening,45,23.0,1,1,No,09:00,No
+490,15.0,Female,Dental,Tue,Afternoon,36,4.1,4,0,Yes,09:00,No
+491,15.0,Female,pediatrics ,Tue,Morning,55,7.0,2,0,No,09:00,No
+492,35.0,Male,Cardiology,Tue,Evening,52,6.6,4,2,No,,Yes
+493,20.0,Female,General,Tue,Morning,45,7.6,4,0,No,09:00,No
+494,18.0,Male,pediatrics ,Wed,Evening,36,21.9,4,1,No,09:00,No
+495,82.0,Male,Dental,Thu,Evening,17,10.1,1,0,Yes,09:00,No
+496,54.0,Female,Dental,Wed,Morning,24,4.5,5,0,No,09:00,No
+497,2.0,Female,Dental,Fri,Evening,7,17.5,0,0,No,09:00,No
+498,10.0,Male,pediatrics ,Wed,Morning,22,11.4,6,0,No,09:00,No
+499,73.0,Female,pediatrics ,Wed,Afternoon,55,4.6,2,0,Yes,09:00,No
+500,25.0,Male,Dental,Mon,Morning,25,15.7,1,1,No,,Yes
+501,14.0,Female,pediatrics ,Fri,Morning,6,1.9,2,0,No,09:00,No
+502,60.0,Female,Cardiology,Mon,Evening,39,2.5,3,0,No,09:00,No
+503,75.0,Male,Dental,Mon,Afternoon,57,1.3,3,0,Yes,09:00,No
+504,36.0,Female,pediatrics ,Fri,Afternoon,52,0.7,1,0,Yes,09:00,No
+505,67.0,Male,General,Wed,Afternoon,16,15.0,3,0,No,09:00,No
+506,38.0,Male,Dental,Mon,Evening,27,7.7,6,0,Yes,09:00,No
+507,10.0,Female,Dental,Wed,Evening,31,1.5,3,2,Yes,,Yes
+508,,Female,Dental,Wed,Afternoon,14,6.4,5,3,No,,Yes
+509,82.0,Male,pediatrics ,Mon,Morning,16,12.5,3,3,No,,Yes
+510,250.0,Male,Cardiology,Thu,Morning,14,3.5,0,0,Yes,09:00,No
+511,9.0,Male,General,Thu,Afternoon,59,5.1,1,0,Yes,,Yes
+512,51.0,Male,General,Mon,Morning,44,23.7,4,0,Yes,,Yes
+513,56.0,Female,pediatrics ,Thu,Morning,50,5.5,1,0,Yes,,Yes
+514,8.0,Female,Dental,Tue,Morning,48,1.6,4,0,Yes,09:00,No
+515,85.0,Male,Dental,Thu,Evening,57,,4,1,No,09:00,No
+516,10.0,Male,Cardiology,Tue,Afternoon,6,1.4,4,1,No,09:00,No
+517,24.0,Male,Cardiology,Tue,Evening,52,10.7,1,0,Yes,,Yes
+518,87.0,Female,pediatrics ,Wed,Afternoon,3,3.1,5,4,Yes,,Yes
+519,50.0,Male,Dental,Wed,Afternoon,28,3.0,1,0,No,,Yes
+520,61.0,Male,pediatrics ,Tue,Evening,35,25.1,0,0,Yes,09:00,No
+521,44.0,Female,pediatrics ,Fri,Evening,21,2.2,2,0,Yes,,Yes
+522,67.0,Male,pediatrics ,Thu,Morning,8,1.8,5,2,Yes,09:00,No
+523,8.0,Male,Dental,Wed,Morning,11,2.6,3,1,No,09:00,No
+524,61.0,Female,General,Tue,Afternoon,49,12.8,5,0,Yes,09:00,No
+525,6.0,Female,Dental,Wed,Morning,19,9.7,1,0,Yes,09:00,No
+526,16.0,Female,Dental,Mon,Morning,18,4.2,2,0,No,,Yes
+527,46.0,Male,Dental,Fri,Morning,55,3.9,7,1,Yes,,Yes
+528,40.0,Female,General,Mon,Evening,8,9.2,5,2,Yes,09:00,No
+529,14.0,Female,pediatrics ,Thu,Afternoon,54,7.9,1,0,Yes,09:00,No
+530,72.0,Female,pediatrics ,Tue,Morning,55,5.8,3,1,No,09:00,No
+531,27.0,Female,Cardiology,Thu,Evening,35,10.0,3,1,No,09:00,No
+532,78.0,Female,Cardiology,Tue,Afternoon,9,2.4,3,2,No,09:00,No
+533,2.0,Male,General,Mon,Evening,9,3.2,4,0,Yes,09:00,No
+534,22.0,Female,pediatrics ,Fri,Morning,17,,5,1,Yes,09:00,No
+535,27.0,Female,General,Thu,Evening,34,8.4,0,0,No,,Yes
+536,,Female,Cardiology,Mon,Morning,9,6.8,2,0,No,,Yes
+537,36.0,Female,Cardiology,Mon,Afternoon,27,24.5,3,0,Yes,,Yes
+538,,Female,Cardiology,Wed,Afternoon,6,11.6,7,2,No,09:00,No
+539,51.0,Male,Dental,Fri,Morning,32,4.4,5,1,No,09:00,No
+540,86.0,Male,pediatrics ,Wed,Afternoon,1,3.4,1,0,No,09:00,No
+541,12.0,Male,pediatrics ,Mon,Morning,42,8.7,4,2,No,,Yes
+542,23.0,Female,Dental,Thu,Afternoon,3,15.0,0,0,Yes,09:00,No
+543,43.0,Male,General,Wed,Evening,11,1.1,2,0,Yes,09:00,No
+544,65.0,Male,pediatrics ,Thu,Morning,10,8.2,3,1,Yes,09:00,No
+545,13.0,Female,Cardiology,Tue,Afternoon,49,5.1,2,0,Yes,09:00,No
+546,21.0,Female,pediatrics ,Mon,Evening,3,7.7,2,1,No,09:00,No
+547,21.0,Male,Cardiology,Mon,Morning,25,1.7,1,0,No,09:00,No
+548,55.0,Female,Dental,Thu,Morning,35,14.9,1,0,No,09:00,No
+549,8.0,Female,Cardiology,Thu,Morning,30,17.8,1,0,Yes,09:00,No
+550,59.0,Male,Cardiology,Tue,Afternoon,40,10.9,2,0,No,,Yes
+551,38.0,Female,General,Mon,Morning,48,20.2,4,2,Yes,,Yes
+552,30.0,M,Dental,Thu,Evening,23,4.9,6,1,No,,Yes
+553,77.0,Female,Cardiology,Mon,Morning,49,8.1,2,0,Yes,09:00,No
+554,73.0,Female,pediatrics ,Mon,Afternoon,19,11.0,4,1,Yes,,Yes
+555,72.0,Female,Cardiology,Wed,Morning,59,8.8,4,2,Yes,09:00,No
+556,79.0,Female,pediatrics ,Thu,Morning,30,5.4,1,0,No,09:00,No
+557,21.0,Male,Cardiology,Fri,Morning,44,,4,0,Yes,09:00,No
+558,77.0,Male,Cardiology,Thu,Afternoon,52,16.7,1,0,Yes,09:00,No
+559,16.0,Male,General,Fri,Morning,47,6.5,1,0,Yes,09:00,No
+560,30.0,Male,Dental,Thu,Morning,51,14.4,1,0,No,,Yes
+561,50.0,Female,General,Fri,Afternoon,32,6.3,5,3,Yes,,Yes
+562,67.0,Female,Cardiology,Mon,Afternoon,2,14.3,2,0,Yes,,Yes
+563,52.0,Female,pediatrics ,Mon,Morning,29,7.1,1,0,Yes,09:00,No
+564,50.0,Male,Dental,Thu,Afternoon,10,10.3,2,0,Yes,09:00,No
+565,34.0,Female,Dental,Fri,Afternoon,53,3.8,3,1,No,,Yes
+566,53.0,Female,pediatrics ,Thu,Evening,14,8.1,2,0,No,,Yes
+567,43.0,Male,pediatrics ,Tue,Afternoon,13,3.8,3,1,Yes,09:00,No
+568,43.0,Male,pediatrics ,Wed,Evening,14,4.8,3,0,No,09:00,No
+569,53.0,Female,Dental,Mon,Morning,38,5.1,1,0,Yes,09:00,No
+570,54.0,Male,Cardiology,Tue,Morning,34,5.8,4,1,No,,Yes
+571,30.0,Male,General,Thu,Afternoon,56,,3,0,Yes,09:00,No
+572,,Male,Cardiology,Mon,Morning,24,4.6,7,3,Yes,09:00,No
+573,27.0,Female,Dental,Wed,Evening,16,7.5,3,0,Yes,09:00,No
+574,37.0,Female,Cardiology,Tue,Afternoon,2,14.3,2,1,Yes,09:00,No
+575,,Female,Dental,Wed,Afternoon,0,10.2,6,1,No,09:00,No
+576,16.0,Male,General,Thu,Afternoon,22,1.2,2,0,No,09:00,No
+577,85.0,M,General,Fri,Morning,55,1.7,3,2,No,,Yes
+578,25.0,Male,Cardiology,Wed,Afternoon,31,8.9,2,0,Yes,09:00,No
+579,66.0,Female,General,Fri,Evening,53,4.4,2,1,No,09:00,No
+580,12.0,Female,pediatrics ,Thu,Afternoon,6,1.4,3,2,Yes,09:00,No
+581,87.0,Male,Cardiology,Fri,Afternoon,5,4.2,2,0,No,09:00,No
+582,19.0,Female,Cardiology,Thu,Afternoon,50,9.1,1,0,No,09:00,No
+583,36.0,Male,Cardiology,Wed,Afternoon,6,5.0,3,0,Yes,09:00,No
+584,70.0,Male,Cardiology,Thu,Evening,3,6.9,4,0,Yes,09:00,No
+585,18.0,Female,pediatrics ,Tue,Evening,24,5.4,4,0,Yes,09:00,No
+586,49.0,Female,Dental,Thu,Afternoon,55,3.7,6,1,No,,Yes
+587,70.0,Female,General,Thu,Evening,41,8.0,3,2,No,,Yes
+588,3.0,Female,General,Thu,Morning,5,1.3,3,1,Yes,09:00,No
+589,3.0,Male,General,Mon,Morning,50,3.3,2,0,No,09:00,No
+590,71.0,Female,Cardiology,Wed,Morning,50,11.6,3,0,No,09:00,No
+591,24.0,Female,Dental,Thu,Evening,48,1.7,4,3,Yes,,Yes
+592,,Female,pediatrics ,Mon,Afternoon,54,6.7,4,1,No,09:00,No
+593,83.0,Female,Cardiology,Thu,Afternoon,14,,1,1,Yes,09:00,No
+594,79.0,Male,General,Fri,Morning,58,4.4,5,1,No,09:00,No
+595,89.0,Male,General,Wed,Afternoon,19,12.3,0,0,Yes,,Yes
+596,74.0,Male,Cardiology,Fri,Morning,48,14.1,4,1,No,,Yes
+597,35.0,Male,Cardiology,Fri,Afternoon,34,2.6,3,1,Yes,09:00,No
+598,89.0,Female,Dental,Wed,Afternoon,46,5.8,5,2,Yes,09:00,No
+599,31.0,Male,General,Fri,Evening,37,0.9,4,1,Yes,09:00,No
+600,53.0,Female,General,Fri,Evening,38,11.9,3,1,No,09:00,No
+601,1.0, female,Dental,Mon,Morning,36,6.4,1,1,Yes,09:00,No
+602,86.0,Female,Cardiology,Fri,Evening,46,1.6,0,0,No,09:00,No
+603,53.0,Female,Cardiology,Mon,Afternoon,44,3.4,3,1,No,09:00,No
+604,85.0,Female,General,Wed,Afternoon,8,,0,0,No,09:00,No
+605,32.0,Male,General,Fri,Afternoon,49,3.3,1,0,No,09:00,No
+606,28.0,Female,Cardiology,Thu,Morning,32,1.0,1,0,No,09:00,No
+607,47.0, female,Cardiology,Tue,Morning,19,16.6,2,1,Yes,09:00,No
+608,77.0,Female,pediatrics ,Thu,Afternoon,30,2.7,3,0,No,09:00,No
+609,49.0,Male,pediatrics ,Tue,Evening,58,6.7,3,1,Yes,09:00,No
+610,71.0,Male,Cardiology,Tue,Afternoon,51,9.1,2,1,No,,Yes
+611,20.0,Female,Cardiology,Fri,Afternoon,50,14.1,5,3,Yes,,Yes
+612,70.0,Female,Cardiology,Mon,Evening,27,6.8,1,0,No,09:00,No
+613,66.0,Female,Dental,Fri,Evening,47,5.4,1,1,No,,Yes
+614,80.0,Male,Cardiology,Wed,Afternoon,23,7.1,1,0,Yes,09:00,No
+615,6.0,Male,pediatrics ,Mon,Morning,41,2.6,2,0,No,09:00,No
+616,35.0,Female,pediatrics ,Thu,Evening,38,2.8,7,2,Yes,,Yes
+617,8.0,Female,Cardiology,Mon,Evening,14,5.3,2,1,Yes,09:00,No
+618,36.0,Female,General,Tue,Evening,15,,1,0,No,09:00,No
+619,68.0,Female,General,Tue,Evening,3,3.7,1,0,No,09:00,No
+620,57.0,Male,pediatrics ,Thu,Afternoon,8,4.5,1,1,Yes,09:00,No
+621,68.0,Female,Cardiology,Tue,Morning,26,22.2,7,2,No,,Yes
+622,66.0,Female,Cardiology,Thu,Morning,28,15.3,3,1,No,,Yes
+623,89.0,Male,Dental,Mon,Evening,9,9.1,6,3,No,,Yes
+624,79.0,Male,pediatrics ,Thu,Afternoon,25,12.1,0,0,No,09:00,No
+625,53.0,Male,Cardiology,Thu,Afternoon,36,2.8,0,0,Yes,09:00,No
+626,78.0,Female,Cardiology,Tue,Afternoon,13,7.2,3,0,Yes,09:00,No
+627,5.0,Male,pediatrics ,Fri,Evening,20,11.0,1,0,No,09:00,No
+628,65.0,Male,General,Wed,Afternoon,22,2.8,2,0,No,,Yes
+629,47.0,Male,pediatrics ,Thu,Morning,30,1.7,3,1,Yes,09:00,No
+630,86.0,Female,Dental,Mon,Evening,21,8.4,2,0,No,09:00,No
+631,45.0,Male,General,Fri,Afternoon,44,1.9,1,1,No,09:00,No
+632,16.0,Male,General,Tue,Morning,19,9.7,3,1,No,09:00,No
+633,65.0,Male,Dental,Thu,Morning,26,13.9,6,2,Yes,,Yes
+634,85.0,Male,pediatrics ,Mon,Afternoon,22,2.9,2,1,Yes,,Yes
+635,2.0,Male,General,Mon,Evening,10,3.1,3,0,Yes,09:00,No
+636,6.0,Male,Dental,Mon,Morning,41,13.6,1,0,No,,Yes
+637,59.0, female,pediatrics ,Fri,Morning,14,6.9,2,0,No,09:00,No
+638,50.0,Female,Dental,Tue,Morning,17,12.4,2,1,Yes,09:00,No
+639,49.0,Female,Dental,Fri,Morning,47,5.4,1,0,No,,Yes
+640,9.0,Male,General,Wed,Afternoon,56,5.7,2,0,No,09:00,No
+641,51.0,Male,Dental,Mon,Morning,40,6.7,3,1,Yes,,Yes
+642,51.0,Male,Dental,Wed,Evening,54,19.3,4,2,Yes,,Yes
+643,76.0,Male,General,Wed,Afternoon,51,11.7,4,1,No,09:00,No
+644,35.0,Male,Cardiology,Tue,Afternoon,28,3.6,2,0,No,09:00,No
+645,31.0,Male,pediatrics ,Thu,Morning,46,7.6,4,2,No,09:00,No
+646,8.0,Female,pediatrics ,Fri,Morning,19,5.1,3,1,No,,Yes
+647,51.0,Male,General,Fri,Afternoon,27,4.4,2,1,Yes,09:00,No
+648,58.0,Female,Dental,Wed,Morning,32,9.5,1,1,No,09:00,No
+649,25.0,Male,Dental,Fri,Afternoon,57,8.1,4,0,No,09:00,No
+650,66.0,Male,Dental,Fri,Afternoon,50,2.9,7,1,Yes,09:00,No
+651,84.0,Female,Dental,Mon,Afternoon,29,6.7,5,1,Yes,09:00,No
+652,16.0,Female,pediatrics ,Thu,Afternoon,39,4.3,0,0,No,,Yes
+653,51.0,Female,Cardiology,Thu,Evening,12,9.0,6,0,No,09:00,No
+654,62.0,Male,Dental,Mon,Evening,48,4.1,3,0,No,09:00,No
+655,2.0,Female,Dental,Thu,Morning,33,5.8,1,0,Yes,09:00,No
+656,16.0,Female,Dental,Fri,Afternoon,31,4.5,3,0,Yes,09:00,No
+657,36.0,Male,pediatrics ,Tue,Evening,45,1.2,3,1,No,09:00,No
+658,13.0,Female,General,Fri,Evening,37,18.7,1,1,No,09:00,No
+659,32.0,Male,pediatrics ,Fri,Morning,4,6.7,3,1,No,,Yes
+660,14.0,Male,Dental,Thu,Evening,17,19.1,1,0,No,09:00,No
+661,80.0,Female,pediatrics ,Thu,Evening,10,6.9,5,2,Yes,09:00,No
+662,54.0,Female,Cardiology,Wed,Afternoon,44,10.7,3,0,No,09:00,No
+663,30.0,M,Cardiology,Wed,Evening,2,3.9,4,1,Yes,09:00,No
+664,70.0,Male,General,Wed,Afternoon,12,3.9,5,0,No,09:00,No
+665,2.0,Female,pediatrics ,Wed,Evening,35,6.4,2,0,Yes,09:00,No
+666,,Male,pediatrics ,Wed,Evening,41,19.0,4,0,No,09:00,No
+667,61.0,Male,Cardiology,Fri,Evening,30,3.0,3,1,No,09:00,No
+668,73.0,Female,General,Thu,Evening,51,0.9,1,0,No,09:00,No
+669,20.0,Male,Dental,Tue,Evening,55,13.4,3,1,No,09:00,No
+670,53.0,Female,Dental,Wed,Afternoon,7,11.2,1,0,No,09:00,No
+671,69.0,Female,Dental,Tue,Afternoon,57,4.7,3,0,No,09:00,No
+672,71.0,Male,General,Mon,Afternoon,36,24.0,5,0,Yes,,Yes
+673,16.0,Female,pediatrics ,Tue,Evening,38,24.6,6,0,Yes,09:00,No
+674,87.0,Female,Cardiology,Mon,Afternoon,5,1.1,3,0,No,09:00,No
+675,25.0,Female,Dental,Fri,Morning,37,3.8,6,2,No,09:00,No
+676,35.0,Male,pediatrics ,Mon,Evening,43,6.4,2,1,No,,Yes
+677,18.0,Male,Dental,Tue,Evening,34,8.9,3,1,No,,Yes
+678,14.0,Male,General,Tue,Evening,5,7.9,5,1,No,,Yes
+679,23.0,Female,pediatrics ,Tue,Morning,31,6.7,1,1,No,09:00,No
+680,13.0,Male,Dental,Tue,Evening,56,2.6,3,1,No,,Yes
+681,66.0,Male,pediatrics ,Thu,Evening,43,9.7,4,1,No,,Yes
+682,54.0,Female,Dental,Fri,Morning,8,10.1,5,3,Yes,,Yes
+683,35.0,Female,pediatrics ,Mon,Morning,57,12.8,2,0,No,09:00,No
+684,49.0,Male,pediatrics ,Tue,Morning,57,2.3,6,0,Yes,09:00,No
+685,54.0,Female,General,Wed,Evening,10,5.6,3,0,No,09:00,No
+686,17.0,Male,General,Tue,Evening,48,4.5,5,3,No,,Yes
+687,27.0,Male,General,Thu,Afternoon,24,2.2,3,2,No,09:00,No
+688,79.0,Female,pediatrics ,Tue,Afternoon,35,5.5,2,0,Yes,,Yes
+689,2.0,M,General,Wed,Afternoon,26,2.7,2,0,No,09:00,No
+690,86.0,Male,Cardiology,Wed,Evening,46,1.9,2,1,Yes,09:00,No
+691,86.0,Female,pediatrics ,Tue,Morning,59,11.3,3,0,No,09:00,No
+692,23.0,Male,Cardiology,Thu,Morning,47,4.7,5,4,Yes,,Yes
+693,29.0,Female,General,Thu,Morning,55,3.6,4,0,Yes,09:00,No
+694,19.0,Male,Cardiology,Wed,Evening,56,15.0,1,0,No,,Yes
+695,50.0,Female,General,Wed,Afternoon,5,10.3,2,1,No,09:00,No
+696,20.0,Female,Cardiology,Fri,Evening,15,0.8,4,1,Yes,09:00,No
+697,71.0,Female,Dental,Fri,Evening,43,8.9,1,1,Yes,09:00,No
+698,35.0,Female,Dental,Fri,Morning,35,8.9,2,0,Yes,09:00,No
+699,,Female,Dental,Mon,Evening,3,5.3,2,0,No,09:00,No
+700,76.0,Female,General,Fri,Morning,5,5.2,2,0,Yes,09:00,No
+701,36.0,M,pediatrics ,Fri,Evening,31,1.4,5,1,Yes,09:00,No
+702,54.0,Female,Cardiology,Fri,Evening,36,23.8,3,0,Yes,09:00,No
+703,3.0,Female,Cardiology,Thu,Evening,10,5.5,3,1,Yes,,Yes
+704,7.0,Female,Dental,Tue,Morning,10,8.6,1,0,Yes,09:00,No
+705,46.0,Male,General,Thu,Evening,7,5.8,0,0,No,09:00,No
+706,43.0,Female,Cardiology,Wed,Evening,33,3.7,2,0,No,09:00,No
+707,36.0,Male,Cardiology,Fri,Morning,0,11.9,2,1,Yes,09:00,No
+708,9.0,Male,General,Tue,Afternoon,34,7.4,1,0,No,,Yes
+709,75.0,Female,pediatrics ,Thu,Evening,28,5.5,0,0,No,09:00,No
+710,37.0,M,Cardiology,Thu,Afternoon,27,8.5,4,1,Yes,,Yes
+711,42.0,Female,General,Fri,Afternoon,40,6.2,2,1,No,,Yes
+712,36.0,Male,Cardiology,Mon,Morning,31,20.0,3,1,No,09:00,No
+713,45.0,Female,pediatrics ,Fri,Afternoon,43,11.6,1,0,No,09:00,No
+714,58.0,Male,Dental,Tue,Evening,45,9.5,5,0,Yes,,Yes
+715,68.0,Male,Dental,Fri,Afternoon,55,1.6,2,2,Yes,,Yes
+716,49.0,Female,pediatrics ,Mon,Evening,47,9.7,2,0,Yes,09:00,No
+717,15.0,Female,General,Tue,Evening,31,9.6,1,1,Yes,,Yes
+718,78.0,Female,Dental,Thu,Evening,29,2.8,1,0,No,09:00,No
+719,26.0,Female,Cardiology,Wed,Afternoon,14,1.5,2,0,No,09:00,No
+720,2.0,M,Dental,Thu,Evening,35,11.3,2,1,No,,Yes
+721,4.0,Male,pediatrics ,Wed,Morning,8,12.3,3,2,No,,Yes
+722,69.0,Male,General,Mon,Afternoon,55,4.0,0,0,No,09:00,No
+723,35.0, female,General,Thu,Morning,50,3.8,3,0,Yes,09:00,No
+724,3.0,Male,pediatrics ,Wed,Evening,7,7.3,3,0,Yes,09:00,No
+725,73.0,Male,Cardiology,Wed,Evening,47,4.6,2,0,Yes,09:00,No
+726,28.0,Female,Cardiology,Tue,Afternoon,7,1.5,2,0,Yes,09:00,No
+727,88.0,Female,General,Fri,Afternoon,43,2.7,3,0,No,09:00,No
+728,79.0,Female,Cardiology,Thu,Afternoon,5,8.3,2,1,Yes,09:00,No
+729,5.0,Female,General,Mon,Evening,29,2.9,3,0,Yes,09:00,No
+730,62.0,Female,General,Mon,Morning,39,,2,1,Yes,09:00,No
+731,54.0,Female,General,Mon,Evening,43,9.5,3,2,No,09:00,No
+732,16.0,Female,General,Mon,Morning,25,8.6,3,0,No,09:00,No
+733,31.0,Female,pediatrics ,Thu,Morning,55,7.2,1,0,Yes,09:00,No
+734,44.0,Female,pediatrics ,Thu,Evening,46,3.5,5,1,Yes,09:00,No
+735,14.0,Female,pediatrics ,Wed,Evening,12,10.4,2,0,Yes,09:00,No
+736,65.0,Female,General,Wed,Afternoon,40,3.4,5,0,No,,Yes
+737,25.0,Female,Cardiology,Fri,Afternoon,43,13.2,0,0,Yes,09:00,No
+738,84.0,Male,Cardiology,Fri,Evening,20,17.9,1,0,No,09:00,No
+739,72.0,Male,Dental,Wed,Evening,44,,2,0,No,,Yes
+740,57.0,Female,General,Wed,Evening,53,16.4,2,2,No,09:00,No
+741,11.0,Female,General,Wed,Evening,49,2.8,2,1,Yes,09:00,No
+742,3.0,Female,pediatrics ,Fri,Afternoon,45,9.5,3,2,Yes,,Yes
+743,13.0,Female,Cardiology,Thu,Morning,38,6.5,7,4,Yes,09:00,No
+744,45.0,Female,pediatrics ,Tue,Morning,16,11.4,1,0,No,,Yes
+745,70.0,M,General,Fri,Afternoon,47,0.8,2,1,Yes,,Yes
+746,14.0,Female,pediatrics ,Tue,Afternoon,21,10.9,1,1,Yes,09:00,No
+747,63.0,Female,Dental,Thu,Evening,31,3.8,1,1,Yes,09:00,No
+748,5.0,Male,pediatrics ,Fri,Morning,18,6.8,3,1,No,09:00,No
+749,24.0,Male,Dental,Fri,Evening,18,23.5,5,2,No,09:00,No
+750,54.0,Female,pediatrics ,Mon,Evening,9,9.8,4,0,Yes,09:00,No
+751,74.0,Female,Cardiology,Tue,Evening,57,,3,0,No,,Yes
+752,70.0, female,Cardiology,Thu,Afternoon,8,8.4,4,2,No,09:00,No
+753,48.0,Female,General,Mon,Morning,5,14.1,2,0,No,,Yes
+754,4.0,Male,General,Mon,Afternoon,56,11.7,3,0,No,09:00,No
+755,27.0,Male,pediatrics ,Tue,Afternoon,33,8.4,0,0,Yes,09:00,No
+756,70.0,Female,Cardiology,Wed,Afternoon,26,7.7,3,2,No,09:00,No
+757,8.0,Male,General,Mon,Afternoon,44,7.3,2,1,No,09:00,No
+758,63.0,Female,Cardiology,Mon,Afternoon,22,6.3,3,1,No,,Yes
+759,63.0,Female,Cardiology,Tue,Afternoon,7,2.2,4,2,No,,Yes
+760,67.0,Female,Dental,Wed,Morning,43,9.6,5,2,No,,Yes
+761,20.0,M,General,Wed,Afternoon,10,4.2,3,0,Yes,09:00,No
+762,22.0,Female,General,Thu,Morning,33,5.7,3,1,No,09:00,No
+763,18.0,Female,Dental,Fri,Afternoon,56,12.2,1,0,No,,Yes
+764,36.0, female,General,Mon,Afternoon,56,6.4,3,0,Yes,,Yes
+765,47.0,Female,Cardiology,Thu,Evening,21,6.0,3,1,Yes,09:00,No
+766,11.0,Male,Dental,Mon,Evening,46,7.4,0,0,No,,Yes
+767,51.0,Male,Dental,Tue,Afternoon,36,5.1,3,1,Yes,09:00,No
+768,22.0,Male,General,Tue,Morning,28,23.2,2,1,No,09:00,No
+769,51.0,Male,Dental,Thu,Evening,8,21.1,3,2,No,,Yes
+770,27.0,Male,General,Tue,Morning,22,20.8,1,1,No,09:00,No
+771,85.0,Female,General,Fri,Morning,39,8.4,1,0,Yes,09:00,No
+772,29.0,M,General,Tue,Morning,59,3.9,2,0,Yes,09:00,No
+773,78.0, female,Dental,Fri,Evening,0,12.5,3,1,No,09:00,No
+774,16.0,Male,Dental,Fri,Afternoon,43,5.2,3,0,No,09:00,No
+775,8.0,Male,Dental,Wed,Morning,50,13.2,1,0,Yes,09:00,No
+776,,Male,General,Mon,Morning,57,3.8,1,0,Yes,09:00,No
+777,,Male,Cardiology,Thu,Afternoon,25,8.8,2,0,Yes,09:00,No
+778,,Female,General,Wed,Evening,7,14.5,1,0,No,09:00,No
+779,16.0,Female,Cardiology,Tue,Afternoon,16,5.4,2,0,No,09:00,No
+780,70.0,Male,General,Wed,Morning,51,5.4,6,0,Yes,,Yes
+781,63.0,Male,Dental,Tue,Afternoon,52,1.7,3,1,Yes,09:00,No
+782,31.0,Female,pediatrics ,Tue,Afternoon,38,3.9,2,1,Yes,09:00,No
+783,30.0,Female,pediatrics ,Fri,Morning,7,8.3,3,0,No,09:00,No
+784,85.0,Male,General,Tue,Morning,7,9.2,1,0,Yes,09:00,No
+785,64.0,Female,General,Wed,Morning,28,10.2,2,0,Yes,09:00,No
+786,22.0,M,General,Thu,Afternoon,35,,3,0,Yes,09:00,No
+787,82.0,Male,pediatrics ,Tue,Morning,1,5.2,2,1,No,09:00,No
+788,37.0,Female,pediatrics ,Thu,Morning,41,1.9,1,0,Yes,09:00,No
+789,8.0,Female,General,Fri,Morning,32,8.0,1,1,Yes,09:00,No
+790,73.0,Male,pediatrics ,Fri,Evening,0,1.4,1,0,No,09:00,No
+791,78.0,Female,Dental,Mon,Afternoon,5,2.5,2,0,Yes,09:00,No
+792,40.0,Male,General,Wed,Evening,27,11.5,4,0,Yes,09:00,No
+793,63.0,Female,Cardiology,Mon,Afternoon,43,4.3,1,0,No,09:00,No
+794,21.0,Female,Cardiology,Thu,Morning,49,16.5,3,2,No,09:00,No
+795,76.0,Female,pediatrics ,Tue,Morning,25,10.4,3,1,Yes,09:00,No
+796,,Male,General,Fri,Evening,17,5.4,1,0,Yes,09:00,No
+797,24.0,M,General,Mon,Afternoon,58,12.8,3,1,Yes,,Yes
+798,45.0,Male,Dental,Fri,Morning,27,5.8,5,2,No,,Yes
+799,,Female,Cardiology,Tue,Afternoon,18,11.1,2,0,No,09:00,No
+800,56.0,Male,Cardiology,Fri,Afternoon,26,3.7,0,0,No,09:00,No
+801,67.0,Female,pediatrics ,Mon,Morning,0,13.3,1,0,No,09:00,No
+802,37.0,Male,pediatrics ,Tue,Evening,18,1.5,1,0,Yes,09:00,No
+803,70.0, female,Dental,Tue,Morning,30,2.5,4,1,No,,Yes
+804,39.0,Female,pediatrics ,Fri,Morning,55,2.9,0,0,No,09:00,No
+805,87.0,M,pediatrics ,Thu,Evening,44,4.1,6,1,Yes,09:00,No
+806,24.0,Female,Dental,Fri,Afternoon,46,8.5,1,0,No,09:00,No
+807,63.0,Female,pediatrics ,Wed,Morning,32,6.6,4,1,No,09:00,No
+808,48.0,Male,General,Thu,Morning,6,11.2,4,0,No,09:00,No
+809,84.0,Male,General,Thu,Afternoon,23,14.6,3,0,No,09:00,No
+810,20.0,Female,pediatrics ,Thu,Evening,59,1.3,4,1,Yes,,Yes
+811,18.0,Male,General,Fri,Morning,2,15.8,3,0,Yes,09:00,No
+812,78.0,Female,Dental,Fri,Afternoon,52,5.7,2,0,Yes,09:00,No
+813,81.0,Male,Cardiology,Wed,Afternoon,41,20.5,2,0,No,,Yes
+814,67.0,Male,pediatrics ,Wed,Evening,17,3.6,2,1,No,09:00,No
+815,43.0,Female,Dental,Thu,Evening,46,0.9,2,1,Yes,,Yes
+816,37.0,Male,General,Thu,Morning,50,10.4,0,0,Yes,09:00,No
+817,60.0,Male,Cardiology,Fri,Afternoon,2,10.0,2,1,Yes,09:00,No
+818,67.0,Male,Dental,Thu,Evening,6,2.5,3,0,No,09:00,No
+819,25.0,Female,pediatrics ,Fri,Afternoon,39,2.8,4,1,Yes,09:00,No
+820,1.0,Female,pediatrics ,Thu,Morning,59,,1,0,Yes,,Yes
+821,7.0, female,pediatrics ,Fri,Morning,1,8.8,2,1,Yes,09:00,No
+822,31.0,Male,pediatrics ,Thu,Afternoon,39,5.2,0,0,No,09:00,No
+823,61.0,Male,pediatrics ,Fri,Evening,8,9.4,0,0,Yes,09:00,No
+824,40.0,Male,Dental,Mon,Morning,39,8.2,1,0,Yes,09:00,No
+825,56.0,Male,Cardiology,Fri,Morning,37,3.1,4,0,Yes,09:00,No
+826,42.0,Female,Dental,Tue,Morning,5,12.4,3,1,Yes,09:00,No
+827,23.0,Female,pediatrics ,Thu,Afternoon,40,10.8,4,1,Yes,,Yes
+828,67.0,Male,Cardiology,Tue,Morning,53,6.8,1,0,No,09:00,No
+829,65.0,Female,pediatrics ,Wed,Morning,51,11.8,3,0,No,,Yes
+830,86.0,Female,Dental,Thu,Afternoon,1,22.2,4,1,No,,Yes
+831,74.0,Male,General,Wed,Evening,14,2.8,1,0,No,09:00,No
+832,34.0,Male,pediatrics ,Thu,Morning,14,5.4,4,1,No,,Yes
+833,63.0,Male,pediatrics ,Mon,Afternoon,27,5.7,2,0,Yes,09:00,No
+834,32.0,Female,Dental,Fri,Afternoon,8,11.6,3,1,No,09:00,No
+835,78.0,M,General,Wed,Evening,51,4.0,2,0,Yes,09:00,No
+836,55.0,Female,General,Thu,Evening,46,11.1,4,0,Yes,,Yes
+837,75.0,Female,pediatrics ,Tue,Evening,48,4.4,3,0,No,09:00,No
+838,26.0,M,General,Wed,Morning,11,2.5,2,0,Yes,09:00,No
+839,2.0,Male,Cardiology,Wed,Evening,0,7.1,2,1,Yes,09:00,No
+840,, female,Dental,Mon,Morning,54,4.4,5,2,Yes,09:00,No
+841,48.0,Male,General,Wed,Evening,17,7.6,2,1,Yes,09:00,No
+842,86.0,Male,pediatrics ,Thu,Morning,39,9.0,3,1,No,,Yes
+843,56.0,Female,Dental,Fri,Morning,54,1.5,3,0,No,09:00,No
+844,73.0,Female,General,Fri,Morning,2,4.8,3,0,Yes,09:00,No
+845,42.0, female,Cardiology,Tue,Morning,0,7.1,2,0,Yes,09:00,No
+846,86.0,Male,Cardiology,Thu,Afternoon,0,11.8,0,0,No,09:00,No
+847,84.0,Female,General,Mon,Afternoon,9,10.8,2,1,No,09:00,No
+848,20.0,Female,pediatrics ,Fri,Evening,3,3.3,7,1,Yes,09:00,No
+849,77.0,Female,Cardiology,Fri,Morning,49,5.9,1,0,No,,Yes
+850,2.0,Female,Dental,Fri,Morning,36,9.3,2,0,Yes,,Yes
+851,53.0,Male,Dental,Wed,Morning,58,5.6,2,0,Yes,09:00,No
+852,39.0,Female,General,Tue,Morning,48,3.6,1,0,Yes,09:00,No
+853,27.0,Female,Dental,Thu,Evening,57,6.4,2,0,No,09:00,No
+854,84.0, female,Cardiology,Thu,Afternoon,14,8.7,2,0,Yes,,Yes
+855,59.0,Male,General,Tue,Morning,17,3.0,2,0,Yes,09:00,No
+856,13.0,Female,Cardiology,Wed,Morning,50,10.0,1,0,Yes,09:00,No
+857,13.0,Female,Dental,Thu,Evening,14,7.4,2,0,Yes,09:00,No
+858,11.0,Female,General,Wed,Afternoon,3,10.3,3,0,No,,Yes
+859,28.0,Female,pediatrics ,Tue,Morning,40,6.3,0,0,Yes,,Yes
+860,7.0,Female,Dental,Tue,Evening,48,20.0,3,0,Yes,,Yes
+861,24.0,Female,Cardiology,Wed,Morning,58,8.6,2,0,No,,Yes
+862,69.0,Female,Dental,Tue,Morning,55,11.1,2,0,No,09:00,No
+863,78.0,Female,Cardiology,Tue,Evening,7,10.0,4,3,Yes,,Yes
+864,70.0,Female,Dental,Mon,Afternoon,46,5.8,1,0,No,09:00,No
+865,45.0, female,General,Tue,Morning,50,8.0,2,0,No,09:00,No
+866,62.0,Female,Dental,Thu,Evening,41,4.1,5,2,No,09:00,No
+867,85.0,Female,General,Tue,Morning,49,19.1,2,1,No,09:00,No
+868,5.0,Male,General,Mon,Evening,50,9.3,4,2,No,,Yes
+869,81.0,Female,Cardiology,Fri,Afternoon,26,3.4,2,1,Yes,,Yes
+870,65.0,Female,General,Wed,Evening,2,16.3,5,2,Yes,09:00,No
+871,35.0,Male,Cardiology,Wed,Evening,27,6.0,3,1,Yes,09:00,No
+872,40.0,Male,General,Wed,Evening,12,12.2,2,2,Yes,,Yes
+873,40.0,Female,General,Wed,Evening,6,1.4,5,1,No,09:00,No
+874,15.0,Male,General,Wed,Afternoon,7,14.3,2,0,Yes,09:00,No
+875,21.0,Male,pediatrics ,Thu,Morning,41,9.0,2,0,Yes,09:00,No
+876,27.0,Female,Dental,Fri,Afternoon,30,3.2,1,0,No,09:00,No
+877,1.0,Female,General,Fri,Afternoon,32,8.9,3,0,No,09:00,No
+878,45.0,Female,General,Wed,Evening,44,17.8,3,0,No,09:00,No
+879,43.0,Male,pediatrics ,Tue,Morning,32,4.2,0,0,Yes,09:00,No
+880,30.0,Female,Dental,Mon,Evening,37,4.2,2,0,Yes,,Yes
+881,16.0,Female,pediatrics ,Wed,Afternoon,5,5.7,7,1,No,,Yes
+882,87.0,Male,General,Fri,Evening,51,7.0,4,1,Yes,,Yes
+883,61.0, female,Cardiology,Tue,Afternoon,26,12.8,2,0,Yes,09:00,No
+884,43.0,Female,General,Fri,Afternoon,9,9.3,2,0,No,09:00,No
+885,65.0,Female,Cardiology,Thu,Morning,48,5.7,1,0,Yes,,Yes
+886,34.0,Female,General,Thu,Evening,44,8.3,0,0,No,09:00,No
+887,20.0,Male,General,Wed,Morning,3,19.8,4,0,Yes,09:00,No
+888,60.0,Female,Dental,Thu,Morning,11,10.5,1,0,No,09:00,No
+889,69.0,Male,pediatrics ,Mon,Afternoon,0,6.2,2,0,No,09:00,No
+890,58.0,Female,Dental,Mon,Morning,16,,3,1,No,09:00,No
+891,51.0,Female,pediatrics ,Mon,Evening,5,7.9,2,1,Yes,09:00,No
+892,1.0,Female,pediatrics ,Thu,Afternoon,42,12.6,8,4,No,09:00,No
+893,57.0,Female,pediatrics ,Wed,Morning,31,3.7,1,0,No,,Yes
+894,56.0,Female,General,Tue,Morning,58,11.5,4,0,No,09:00,No
+895,37.0,Male,Cardiology,Mon,Morning,44,6.1,1,1,Yes,09:00,No
+896,22.0,Female,Dental,Wed,Afternoon,36,6.8,3,0,Yes,09:00,No
+897,88.0,Male,pediatrics ,Tue,Afternoon,30,30.2,4,1,Yes,,Yes
+898,34.0,Female,pediatrics ,Mon,Morning,3,10.7,3,1,Yes,09:00,No
+899,25.0,Male,Dental,Mon,Evening,4,4.5,4,0,No,09:00,No
+900,63.0,Female,Cardiology,Thu,Afternoon,36,9.0,5,1,No,,Yes
+901,43.0,Male,Cardiology,Thu,Afternoon,0,13.1,5,0,No,09:00,No
+902,50.0,Female,General,Tue,Afternoon,2,10.8,5,0,No,09:00,No
+903,58.0, female,Cardiology,Wed,Afternoon,13,0.8,3,0,No,09:00,No
+904,33.0,Male,General,Tue,Morning,53,6.6,2,1,Yes,09:00,No
+905,14.0,Male,pediatrics ,Wed,Evening,27,9.2,3,2,Yes,,Yes
+906,15.0,Male,General,Mon,Morning,42,,2,0,No,09:00,No
+907,84.0,Female,Cardiology,Fri,Morning,24,4.8,1,1,Yes,09:00,No
+908,45.0,Male,pediatrics ,Thu,Afternoon,10,10.9,3,0,Yes,09:00,No
+909,38.0,Female,pediatrics ,Fri,Evening,22,14.4,1,0,No,09:00,No
+910,29.0,Male,Cardiology,Tue,Evening,5,1.5,0,0,No,09:00,No
+911,65.0,Female,Cardiology,Fri,Morning,46,,3,1,Yes,09:00,No
+912,,Female,Dental,Wed,Afternoon,11,8.9,4,1,Yes,09:00,No
+913,,Male,pediatrics ,Mon,Afternoon,22,11.5,2,1,Yes,,Yes
+914,48.0,Female,pediatrics ,Tue,Morning,58,4.2,4,0,No,,Yes
+915,43.0,Male,Dental,Fri,Evening,35,0.8,3,2,No,,Yes
+916,78.0,Female,Cardiology,Thu,Morning,27,6.7,2,0,No,,Yes
+917,77.0,Male,Cardiology,Thu,Morning,32,8.8,3,0,No,09:00,No
+918,35.0,Male,Dental,Tue,Morning,47,5.4,2,0,Yes,09:00,No
+919,86.0,Male,pediatrics ,Thu,Evening,15,13.3,1,0,No,09:00,No
+920,,Female,General,Fri,Morning,38,8.4,4,1,Yes,,Yes
+921,76.0,Female,pediatrics ,Mon,Evening,52,3.9,4,1,Yes,,Yes
+922,6.0,Female,Cardiology,Tue,Evening,34,4.2,2,0,No,09:00,No
+923,12.0,Female,General,Mon,Morning,26,6.8,2,1,No,,Yes
+924,,Male,General,Mon,Morning,8,5.1,6,1,Yes,09:00,No
+925,68.0,Female,Cardiology,Fri,Evening,14,1.3,5,3,Yes,,Yes
+926,7.0,Female,General,Tue,Morning,56,7.9,0,0,Yes,,Yes
+927,8.0,Female,General,Mon,Afternoon,32,4.3,1,0,No,09:00,No
+928,3.0, female,Cardiology,Mon,Evening,18,4.9,3,0,No,09:00,No
+929,18.0,Female,pediatrics ,Fri,Morning,25,2.7,3,0,Yes,09:00,No
+930,82.0,Female,Dental,Wed,Afternoon,34,18.1,3,0,Yes,09:00,No
+931,65.0,Female,General,Thu,Afternoon,32,10.3,3,0,Yes,09:00,No
+932,64.0,Female,Dental,Tue,Afternoon,41,21.1,2,0,Yes,09:00,No
+933,27.0, female,Cardiology,Thu,Evening,15,5.4,4,0,Yes,09:00,No
+934,56.0,Female,Dental,Fri,Afternoon,38,10.7,1,0,Yes,09:00,No
+935,70.0,Male,General,Thu,Morning,26,8.0,5,0,Yes,09:00,No
+936,48.0,Male,General,Wed,Evening,56,4.0,1,1,No,,Yes
+937,77.0,Male,Cardiology,Tue,Afternoon,9,5.3,2,0,No,09:00,No
+938,51.0,Male,pediatrics ,Tue,Morning,8,10.3,3,0,Yes,09:00,No
+939,29.0,Male,Dental,Wed,Afternoon,27,2.7,3,1,No,09:00,No
+940,57.0,Female,General,Wed,Morning,30,13.4,5,2,Yes,09:00,No
+941,84.0,Female,pediatrics ,Mon,Afternoon,41,7.6,6,2,No,,Yes
+942,74.0,Male,pediatrics ,Mon,Evening,24,12.2,2,0,Yes,09:00,No
+943,45.0,Male,Dental,Wed,Morning,54,8.8,3,2,No,,Yes
+944,54.0,Male,Dental,Mon,Evening,28,1.5,2,0,Yes,09:00,No
+945,87.0,Female,General,Wed,Evening,7,6.6,2,1,No,09:00,No
+946,67.0,Female,Dental,Tue,Evening,7,13.6,8,1,Yes,,Yes
+947,45.0,Female,pediatrics ,Tue,Afternoon,58,7.5,3,2,No,09:00,No
+948,26.0,Female,Cardiology,Mon,Morning,8,6.8,5,1,Yes,09:00,No
+949,81.0,Female,General,Wed,Morning,56,7.5,3,2,No,,Yes
+950,87.0,Female,pediatrics ,Mon,Evening,16,1.2,3,1,Yes,09:00,No
+951,7.0,Male,Dental,Thu,Afternoon,5,14.5,5,2,No,09:00,No
+952,3.0,Male,Dental,Fri,Afternoon,18,0.6,1,0,Yes,09:00,No
+953,11.0,Male,Dental,Fri,Evening,36,16.5,1,0,No,09:00,No
+954,35.0,Male,General,Thu,Evening,25,5.1,5,1,No,09:00,No
+955,15.0,Female,General,Fri,Evening,47,9.3,1,0,No,09:00,No
+956,,Female,pediatrics ,Fri,Evening,36,,5,2,Yes,,Yes
+957,82.0,Male,pediatrics ,Thu,Evening,24,11.5,3,0,Yes,,Yes
+958,17.0,Male,General,Tue,Morning,38,10.2,4,2,Yes,09:00,No
+959,74.0,Male,Dental,Wed,Morning,58,9.7,1,0,No,,Yes
+960,13.0,Male,Dental,Fri,Morning,24,1.0,1,0,No,09:00,No
+961,71.0,Male,Cardiology,Thu,Afternoon,9,3.5,5,0,Yes,,Yes
+962,33.0,Male,Dental,Tue,Afternoon,24,8.9,2,1,No,09:00,No
+963,4.0,Male,pediatrics ,Mon,Evening,50,14.3,1,0,Yes,09:00,No
+964,39.0,Male,pediatrics ,Mon,Evening,13,3.1,4,2,No,09:00,No
+965,74.0,Female,General,Tue,Evening,56,3.2,3,0,Yes,09:00,No
+966,84.0,Female,Cardiology,Fri,Morning,35,8.5,2,0,Yes,09:00,No
+967,11.0,Female,pediatrics ,Wed,Evening,36,28.5,2,0,Yes,09:00,No
+968,75.0,Male,General,Mon,Evening,19,4.0,0,0,Yes,09:00,No
+969,27.0,Male,pediatrics ,Fri,Evening,55,5.0,1,0,Yes,09:00,No
+970,42.0,Female,Cardiology,Wed,Afternoon,2,4.5,2,0,Yes,09:00,No
+971,10.0,Female,Dental,Tue,Evening,17,6.1,2,1,Yes,09:00,No
+972,87.0,Male,Cardiology,Fri,Afternoon,25,15.0,5,1,Yes,09:00,No
+973,71.0,Female,pediatrics ,Tue,Morning,28,6.4,0,0,No,,Yes
+974,58.0,Male,Dental,Thu,Afternoon,28,30.2,4,0,Yes,09:00,No
+975,65.0,Female,Dental,Fri,Morning,8,7.3,2,0,Yes,09:00,No
+976,78.0,Female,Cardiology,Wed,Evening,13,16.0,0,0,No,09:00,No
+977,13.0,Female,General,Thu,Morning,5,5.3,2,0,No,09:00,No
+978,22.0,Female,pediatrics ,Tue,Morning,34,2.2,4,1,Yes,09:00,No
+979,4.0,Female,Cardiology,Fri,Afternoon,21,6.4,3,1,No,09:00,No
+980,44.0,Female,General,Mon,Afternoon,33,9.8,1,0,No,,Yes
+981,44.0,Female,pediatrics ,Tue,Afternoon,35,3.6,2,0,No,09:00,No
+982,3.0,Female,General,Fri,Morning,42,14.3,1,0,Yes,,Yes
+983,59.0,Male,Dental,Wed,Afternoon,32,,2,0,Yes,09:00,No
+984,1.0,Female,Cardiology,Mon,Evening,38,2.7,2,1,Yes,,Yes
+985,,Female,pediatrics ,Wed,Morning,35,26.6,1,0,No,09:00,No
+986,63.0,Female,General,Tue,Evening,39,3.4,5,1,No,,Yes
+987,73.0, female,pediatrics ,Wed,Morning,36,4.5,4,1,No,09:00,No
+988,11.0,Male,General,Tue,Morning,18,11.0,2,1,No,09:00,No
+989,78.0,M,pediatrics ,Tue,Evening,14,5.2,0,0,Yes,09:00,No
+990,49.0,Male,Cardiology,Fri,Morning,47,2.8,5,2,Yes,,Yes
+991,77.0,Female,General,Mon,Afternoon,20,4.2,3,1,No,,Yes
+992,62.0,Male,Cardiology,Thu,Afternoon,32,22.0,2,0,No,09:00,No
+993,59.0,Female,General,Mon,Afternoon,11,10.1,1,0,Yes,09:00,No
+994,3.0,Male,Cardiology,Wed,Afternoon,25,11.5,4,1,Yes,09:00,No
+995,62.0,Female,Dental,Thu,Afternoon,31,8.2,9,1,No,09:00,No
+996,40.0,Female,Dental,Fri,Evening,37,9.2,4,2,Yes,09:00,No
+997,76.0,Male,Dental,Tue,Afternoon,31,4.9,1,0,Yes,09:00,No
+998,61.0,Male,pediatrics ,Mon,Afternoon,21,7.5,2,0,No,09:00,No
+999,7.0,M,Cardiology,Thu,Evening,57,0.9,2,1,Yes,09:00,No
+1000,80.0,Female,Dental,Fri,Afternoon,30,13.0,2,0,Yes,09:00,No
+1001,6.0,Female,General,Wed,Evening,48,4.8,3,0,No,09:00,No
+1002,27.0,Female,Cardiology,Mon,Evening,44,2.4,5,1,Yes,,Yes
+1003,,Female,Dental,Wed,Evening,33,7.8,7,0,No,,Yes
+1004,87.0,Female,General,Tue,Afternoon,53,5.8,2,1,Yes,09:00,No
+1005,14.0,Female,Cardiology,Wed,Afternoon,7,12.7,3,1,Yes,09:00,No
+1006,76.0,Male,General,Mon,Morning,55,6.5,2,0,Yes,09:00,No
+1007,20.0,Female,pediatrics ,Tue,Morning,51,4.1,3,2,No,,Yes
+1008,58.0,Male,Dental,Fri,Morning,30,6.6,0,0,Yes,09:00,No
+1009,9.0,Male,Dental,Mon,Afternoon,44,17.2,2,0,No,,Yes
+1010,35.0,Male,Dental,Fri,Morning,31,,2,0,Yes,09:00,No
+1011,56.0,Female,General,Wed,Morning,16,10.1,1,0,Yes,09:00,No
+1012,64.0,Female,General,Wed,Afternoon,47,13.4,0,0,No,,Yes
+1013,78.0,Female,Cardiology,Fri,Afternoon,14,10.6,2,0,No,09:00,No
+1014,73.0,Male,General,Tue,Morning,18,3.2,3,0,No,09:00,No
+1015,47.0,Female,Cardiology,Fri,Afternoon,31,11.6,0,0,Yes,09:00,No
+1016,27.0,Female,Cardiology,Tue,Afternoon,50,14.4,2,0,Yes,09:00,No
+1017,24.0,M,pediatrics ,Tue,Morning,23,15.0,2,0,No,09:00,No
+1018,89.0,Male,Cardiology,Wed,Morning,29,2.6,3,1,Yes,09:00,No
+1019,55.0,Male,General,Thu,Morning,2,4.5,0,0,Yes,09:00,No
+1020,81.0,Female,pediatrics ,Tue,Evening,6,4.0,5,2,No,09:00,No
+1021,39.0, female,General,Thu,Morning,3,5.3,1,0,No,09:00,No
+1022,44.0,Female,General,Mon,Morning,4,9.3,2,0,Yes,,Yes
+1023,,Female,Cardiology,Thu,Morning,52,,7,0,No,09:00,No
+1024,65.0,Male,General,Thu,Afternoon,50,7.6,3,2,No,,Yes
+1025,18.0,Male,pediatrics ,Wed,Evening,49,2.0,6,1,Yes,09:00,No
+1026,47.0,Female,Cardiology,Thu,Morning,3,4.4,2,1,No,,Yes
+1027,250.0,Female,pediatrics ,Thu,Evening,4,15.7,3,0,No,09:00,No
+1028,68.0,Female,General,Fri,Morning,16,14.4,1,0,Yes,09:00,No
+1029,3.0,Male,Dental,Tue,Afternoon,33,6.4,4,2,Yes,09:00,No
+1030,74.0,Male,General,Wed,Morning,20,11.6,3,0,Yes,09:00,No
+1031,83.0,Female,General,Wed,Morning,29,8.8,2,0,No,09:00,No
+1032,,Female,Cardiology,Tue,Afternoon,10,12.5,2,1,Yes,09:00,No
+1033,57.0,Male,pediatrics ,Fri,Afternoon,43,11.9,5,2,Yes,,Yes
+1034,8.0,Male,Cardiology,Wed,Evening,18,6.8,2,1,Yes,09:00,No
+1035,33.0,Female,pediatrics ,Wed,Afternoon,3,10.1,1,1,Yes,09:00,No
+1036,30.0,Male,General,Mon,Morning,44,9.2,1,0,Yes,09:00,No
+1037,47.0,M,Cardiology,Wed,Afternoon,54,6.9,5,3,No,,Yes
+1038,82.0,Female,Dental,Thu,Evening,0,5.9,5,0,No,09:00,No
+1039,42.0,Male,Cardiology,Wed,Afternoon,26,20.1,2,0,Yes,09:00,No
+1040,,Male,Dental,Thu,Afternoon,49,6.9,0,0,Yes,09:00,No
+1041,9.0,Male,Dental,Mon,Afternoon,42,11.1,0,0,Yes,09:00,No
+1042,79.0,Male,General,Mon,Afternoon,51,19.1,2,0,No,09:00,No
+1043,29.0,Male,Dental,Tue,Evening,24,10.1,2,0,No,09:00,No
+1044,42.0,Male,pediatrics ,Tue,Afternoon,22,9.8,2,1,No,09:00,No
+1045,9.0,Female,pediatrics ,Fri,Afternoon,42,7.0,4,0,No,,Yes
+1046,26.0,Male,Cardiology,Fri,Afternoon,9,9.3,5,1,Yes,09:00,No
+1047,,Female,Cardiology,Wed,Afternoon,14,5.5,2,2,Yes,09:00,No
+1048,81.0,Female,pediatrics ,Wed,Evening,36,32.7,2,1,Yes,09:00,No
+1049,30.0,Female,pediatrics ,Tue,Evening,40,2.0,4,2,No,,Yes
+1050,50.0,Male,pediatrics ,Wed,Evening,7,6.1,2,1,Yes,09:00,No
+1051,78.0,M,pediatrics ,Thu,Afternoon,30,10.2,6,2,Yes,09:00,No
+1052,33.0,Male,Cardiology,Thu,Evening,21,9.8,2,1,No,09:00,No
+1053,27.0,Male,General,Fri,Morning,30,5.5,3,2,No,,Yes
+1054,4.0,Female,General,Wed,Morning,57,1.4,2,0,Yes,,Yes
+1055,81.0,Male,Cardiology,Tue,Morning,4,2.4,3,0,No,09:00,No
+1056,10.0,M,pediatrics ,Mon,Afternoon,59,8.0,1,0,No,,Yes
+1057,20.0,Female,Cardiology,Thu,Evening,26,1.0,3,1,No,09:00,No
+1058,13.0,Male,Cardiology,Fri,Morning,46,10.7,0,0,No,09:00,No
+1059,63.0,Male,pediatrics ,Wed,Morning,25,15.2,5,1,Yes,09:00,No
+1060,33.0,Female,General,Fri,Afternoon,18,12.0,3,1,No,,Yes
+1061,63.0,Male,Dental,Tue,Evening,46,,4,1,No,,Yes
+1062,55.0,Female,Dental,Mon,Morning,41,1.0,5,1,No,09:00,No
+1063,2.0,Female,pediatrics ,Thu,Evening,8,5.7,3,1,No,09:00,No
+1064,28.0,Female,Cardiology,Mon,Morning,42,3.0,1,0,No,,Yes
+1065,1.0,Female,Dental,Mon,Morning,45,1.6,2,0,No,,Yes
+1066,6.0,Female,pediatrics ,Thu,Afternoon,23,4.8,6,2,No,09:00,No
+1067,43.0,Male,pediatrics ,Wed,Evening,55,18.8,2,1,No,09:00,No
+1068,24.0,Female,Dental,Thu,Evening,38,22.2,3,2,No,,Yes
+1069,8.0,Male,Dental,Thu,Morning,20,3.3,3,1,Yes,09:00,No
+1070,37.0,Male,pediatrics ,Tue,Morning,0,7.3,2,0,No,,Yes
+1071,41.0,Female,pediatrics ,Thu,Afternoon,40,9.2,3,2,Yes,09:00,No
+1072,89.0,Female,Dental,Wed,Afternoon,12,5.7,1,0,No,,Yes
+1073,59.0, female,Cardiology,Wed,Morning,45,15.9,2,0,No,09:00,No
+1074,35.0,Male,Dental,Thu,Afternoon,31,4.8,2,0,No,09:00,No
+1075,43.0, female,General,Tue,Morning,28,4.2,3,0,No,,Yes
+1076,8.0,Female,Dental,Wed,Evening,9,3.5,4,0,Yes,09:00,No
+1077,35.0,Male,Cardiology,Wed,Morning,42,5.7,3,1,Yes,,Yes
+1078,52.0,Male,pediatrics ,Mon,Afternoon,9,0.3,2,0,No,09:00,No
+1079,2.0,M,Dental,Tue,Afternoon,25,5.9,0,0,No,,Yes
+1080,82.0,Female,pediatrics ,Mon,Morning,50,7.6,3,0,No,,Yes
+1081,46.0, female,pediatrics ,Mon,Afternoon,55,8.0,4,1,No,09:00,No
+1082,71.0,Female,pediatrics ,Wed,Morning,59,2.8,2,2,No,,Yes
+1083,25.0,Male,General,Fri,Afternoon,57,7.9,4,2,Yes,09:00,No
+1084,75.0,Male,pediatrics ,Fri,Afternoon,33,7.8,2,0,Yes,,Yes
+1085,33.0,Male,Cardiology,Thu,Morning,12,7.9,3,2,No,09:00,No
+1086,83.0,Female,Dental,Wed,Morning,50,12.2,3,1,No,,Yes
+1087,47.0,Male,Cardiology,Tue,Morning,48,2.7,2,1,No,09:00,No
+1088,57.0,Female,Cardiology,Tue,Evening,59,5.7,3,0,No,,Yes
+1089,19.0,Female,pediatrics ,Thu,Morning,39,1.3,7,2,No,,Yes
+1090,89.0,Male,pediatrics ,Fri,Evening,8,11.4,2,0,No,09:00,No
+1091,18.0,Male,Dental,Fri,Afternoon,30,3.1,4,0,No,09:00,No
+1092,3.0,Female,General,Tue,Evening,26,13.5,4,2,Yes,09:00,No
+1093,40.0,Male,General,Wed,Evening,50,13.8,2,1,No,,Yes
+1094,75.0,Female,General,Wed,Morning,23,6.2,3,0,No,09:00,No
+1095,82.0,Male,pediatrics ,Mon,Afternoon,19,5.9,0,0,Yes,09:00,No
+1096,77.0,Male,Cardiology,Mon,Evening,4,1.9,3,0,No,09:00,No
+1097,,Male,General,Mon,Morning,50,,2,0,No,09:00,No
+1098,82.0,Male,Dental,Thu,Afternoon,45,12.1,3,1,No,,Yes
+1099,44.0,Male,pediatrics ,Tue,Afternoon,2,8.6,2,0,Yes,09:00,No
+1100,43.0,Female,Dental,Thu,Morning,26,17.2,0,0,No,09:00,No
+1101,17.0,Male,Cardiology,Tue,Evening,28,5.2,1,0,Yes,09:00,No
+1102,71.0,Female,General,Thu,Morning,28,5.2,3,0,No,,Yes
+1103,29.0,Female,pediatrics ,Mon,Evening,55,3.3,1,1,No,09:00,No
+1104,18.0,Male,General,Tue,Morning,9,24.9,4,2,No,09:00,No
+1105,33.0,Female,pediatrics ,Tue,Afternoon,18,1.9,6,3,No,,Yes
+1106,54.0,Female,General,Wed,Afternoon,10,11.5,3,1,Yes,09:00,No
+1107,25.0,M,General,Wed,Evening,14,12.3,3,1,No,09:00,No
+1108,32.0,Female,Cardiology,Mon,Evening,54,11.9,3,2,No,,Yes
+1109,,Female,General,Thu,Evening,56,3.6,2,0,Yes,09:00,No
+1110,,Female,General,Fri,Evening,2,6.2,1,0,Yes,09:00,No
+1111,64.0,Female,General,Mon,Evening,37,10.4,5,0,Yes,,Yes
+1112,61.0,Male,Dental,Mon,Morning,13,4.3,1,0,No,09:00,No
+1113,13.0,Male,pediatrics ,Fri,Evening,11,5.5,2,0,No,09:00,No
+1114,31.0,Male,General,Thu,Afternoon,17,4.3,1,0,No,09:00,No
+1115,58.0,Female,Dental,Fri,Afternoon,11,7.5,2,0,No,09:00,No
+1116,20.0,Male,Cardiology,Thu,Morning,29,7.1,2,0,Yes,09:00,No
+1117,7.0,Female,Cardiology,Thu,Evening,59,19.3,4,0,No,,Yes
+1118,29.0,Male,Cardiology,Mon,Morning,35,10.6,2,1,Yes,09:00,No
+1119,61.0,Male,pediatrics ,Wed,Afternoon,43,2.3,4,0,Yes,09:00,No
+1120,60.0,Female,Dental,Tue,Morning,29,2.5,3,0,Yes,09:00,No
+1121,12.0,Male,Dental,Fri,Afternoon,0,11.7,1,0,Yes,09:00,No
+1122,61.0,Male,pediatrics ,Mon,Afternoon,5,7.1,2,0,No,09:00,No
+1123,18.0,Female,Dental,Mon,Afternoon,16,23.9,7,2,No,,Yes
+1124,66.0,Male,General,Wed,Afternoon,14,,3,1,No,09:00,No
+1125,51.0,Male,General,Fri,Evening,50,3.3,5,0,Yes,,Yes
+1126,12.0,Female,Cardiology,Fri,Evening,50,8.7,1,0,Yes,09:00,No
+1127,32.0,Female,General,Wed,Afternoon,51,2.5,0,0,Yes,09:00,No
+1128,73.0,Male,Dental,Wed,Evening,38,11.5,1,1,No,,Yes
+1129,39.0, female,Cardiology,Tue,Evening,33,21.1,4,1,Yes,,Yes
+1130,62.0,Male,General,Fri,Morning,38,7.9,2,1,Yes,,Yes
+1131,67.0,Male,Cardiology,Mon,Afternoon,24,5.1,3,0,No,09:00,No
+1132,3.0,Male,pediatrics ,Mon,Evening,40,9.4,2,0,No,09:00,No
+1133,83.0,Female,pediatrics ,Wed,Afternoon,47,13.2,4,2,No,,Yes
+1134,30.0,Female,pediatrics ,Tue,Morning,45,13.3,2,1,Yes,,Yes
+1135,71.0,Female,pediatrics ,Wed,Afternoon,36,5.1,1,1,No,,Yes
+1136,42.0,Male,Dental,Fri,Afternoon,3,4.2,4,1,Yes,09:00,No
+1137,52.0,Male,pediatrics ,Tue,Evening,43,8.4,2,1,No,,Yes
+1138,33.0, female,pediatrics ,Fri,Afternoon,21,5.4,6,1,Yes,09:00,No
+1139,76.0,Female,Dental,Tue,Morning,44,15.9,2,1,No,,Yes
+1140,11.0,Male,Cardiology,Tue,Morning,32,5.4,0,0,No,09:00,No
+1141,80.0,Male,pediatrics ,Mon,Morning,52,7.4,4,0,No,09:00,No
+1142,19.0,Female,Cardiology,Thu,Morning,20,9.2,1,0,Yes,09:00,No
+1143,79.0,Female,General,Fri,Evening,55,1.9,3,0,Yes,09:00,No
+1144,3.0,Male,General,Fri,Morning,50,4.5,4,0,No,09:00,No
+1145,,Male,Dental,Mon,Afternoon,19,23.2,3,0,No,,Yes
+1146,9.0,Male,General,Thu,Morning,28,12.8,5,0,Yes,09:00,No
+1147,49.0,Female,General,Mon,Afternoon,31,5.3,3,2,Yes,,Yes
+1148,24.0,Male,General,Thu,Evening,46,11.6,2,0,Yes,09:00,No
+1149,54.0,Female,Dental,Thu,Afternoon,41,15.8,4,0,Yes,09:00,No
+1150,73.0,Female,Cardiology,Mon,Morning,51,6.0,3,1,Yes,,Yes
+1151,3.0,Male,Dental,Mon,Evening,22,12.4,3,0,Yes,09:00,No
+1152,47.0,Female,Dental,Mon,Afternoon,30,11.2,3,2,Yes,,Yes
+1153,66.0,M,pediatrics ,Thu,Morning,25,2.6,1,1,Yes,09:00,No
+1154,38.0,Female,General,Thu,Evening,54,6.0,2,1,No,09:00,No
+1155,83.0,Female,Cardiology,Mon,Evening,18,19.6,2,0,Yes,09:00,No
+1156,59.0,Female,Dental,Wed,Afternoon,35,22.8,4,1,Yes,,Yes
+1157,4.0,Male,Cardiology,Thu,Morning,7,12.9,3,1,Yes,09:00,No
+1158,49.0,Female,General,Tue,Afternoon,51,4.3,3,2,No,09:00,No
+1159,35.0,Female,General,Thu,Afternoon,23,0.7,3,1,Yes,09:00,No
+1160,12.0,Female,Cardiology,Tue,Evening,20,3.9,0,0,Yes,09:00,No
+1161,85.0,Female,Cardiology,Tue,Evening,34,2.2,0,0,Yes,09:00,No
+1162,20.0,Male,General,Tue,Morning,29,20.5,4,4,Yes,,Yes
+1163,8.0,Female,Cardiology,Tue,Afternoon,50,1.2,1,0,Yes,09:00,No
+1164,20.0,Female,Dental,Wed,Morning,31,2.6,4,1,Yes,09:00,No
+1165,74.0,Male,pediatrics ,Tue,Afternoon,31,8.3,3,0,No,09:00,No
+1166,54.0,Female,Dental,Tue,Afternoon,6,7.0,6,1,Yes,09:00,No
+1167,73.0,Male,General,Thu,Afternoon,1,19.0,2,0,Yes,09:00,No
+1168,42.0,Female,Dental,Tue,Afternoon,23,10.8,1,0,No,09:00,No
+1169,11.0,Male,General,Thu,Afternoon,59,6.3,4,0,No,09:00,No
+1170,35.0,Female,General,Mon,Evening,55,16.1,1,0,No,09:00,No
+1171,18.0,Female,Dental,Mon,Afternoon,37,5.2,3,2,Yes,,Yes
+1172,50.0,Female,Cardiology,Fri,Morning,37,20.0,2,0,Yes,09:00,No
+1173,24.0,M,Cardiology,Wed,Evening,23,3.4,3,0,Yes,09:00,No
+1174,87.0,Female,pediatrics ,Thu,Afternoon,10,6.9,2,0,No,09:00,No
+1175,34.0,Male,General,Thu,Evening,0,0.8,4,1,Yes,09:00,No
+1176,28.0,Male,General,Mon,Evening,20,13.4,3,1,No,09:00,No
+1177,88.0,Female,Dental,Fri,Morning,18,7.9,1,1,No,09:00,No
+1178,47.0,Female,Cardiology,Wed,Evening,11,20.0,1,0,No,09:00,No
+1179,16.0,Female,pediatrics ,Fri,Evening,15,5.8,4,2,Yes,09:00,No
+1180,43.0,M,General,Wed,Morning,1,1.9,5,3,No,,Yes
+1181,23.0,Male,Cardiology,Wed,Morning,36,9.8,8,2,Yes,09:00,No
+1182,64.0,Male,General,Thu,Morning,55,4.6,2,1,No,09:00,No
+1183,52.0,Female,General,Mon,Evening,41,12.1,2,1,No,09:00,No
+1184,65.0,Male,Cardiology,Thu,Evening,26,3.5,2,0,No,09:00,No
+1185,84.0,Female,Dental,Fri,Morning,25,17.7,2,1,Yes,,Yes
+1186,65.0,Female,General,Thu,Afternoon,18,7.4,0,0,No,09:00,No
+1187,31.0,Female,pediatrics ,Mon,Morning,8,6.3,0,0,Yes,09:00,No
+1188,18.0,Female,Dental,Thu,Morning,35,16.9,1,0,Yes,,Yes
+1189,48.0,Male,Cardiology,Mon,Morning,33,13.5,4,2,Yes,09:00,No
+1190,40.0,Male,pediatrics ,Mon,Morning,0,3.9,3,1,No,09:00,No
+1191,28.0,Female,Cardiology,Tue,Evening,24,13.2,1,1,No,09:00,No
+1192,73.0,Female,General,Tue,Evening,16,11.4,3,0,Yes,09:00,No
+1193,81.0,Male,pediatrics ,Mon,Morning,10,6.6,5,0,No,09:00,No
+1194,34.0,Male,General,Mon,Afternoon,42,12.5,2,1,No,,Yes
+1195,61.0,Female,pediatrics ,Thu,Morning,31,17.7,2,0,Yes,09:00,No
+1196,88.0,Female,pediatrics ,Wed,Afternoon,38,6.8,2,2,No,09:00,No
+1197,2.0,Male,pediatrics ,Mon,Evening,42,6.8,2,2,No,09:00,No
+1198,33.0,M,Cardiology,Wed,Evening,58,6.5,1,1,Yes,,Yes
+1199,66.0,Male,Dental,Thu,Evening,48,3.8,2,1,Yes,09:00,No
+1200,45.0,Female,pediatrics ,Thu,Morning,37,6.7,1,1,No,09:00,No
+1201,,Male,General,Tue,Morning,52,6.2,4,0,Yes,09:00,No
+1202,43.0,Female,Cardiology,Mon,Morning,28,5.9,3,1,No,,Yes
+1203,6.0,Male,Cardiology,Fri,Morning,59,5.8,6,3,Yes,,Yes
+1204,39.0,Female,Dental,Thu,Afternoon,45,2.6,5,1,Yes,09:00,No
+1205,37.0,Female,Dental,Fri,Afternoon,39,14.4,3,0,Yes,09:00,No
+1206,,Female,pediatrics ,Tue,Evening,54,4.5,4,2,No,,Yes
+1207,14.0,Female,Cardiology,Mon,Morning,30,18.3,2,0,No,09:00,No
+1208,14.0,Female,General,Tue,Morning,43,3.2,4,2,No,,Yes
+1209,13.0,Male,General,Tue,Evening,17,21.1,2,1,Yes,09:00,No
+1210,51.0,Male,pediatrics ,Thu,Evening,57,5.4,3,0,No,,Yes
+1211,,Male,Cardiology,Thu,Afternoon,37,13.3,4,2,No,09:00,No
+1212,56.0,Female,Dental,Mon,Morning,46,7.9,4,0,Yes,09:00,No
+1213,73.0,Female,Dental,Wed,Afternoon,27,,2,0,No,,Yes
+1214,76.0,Female,pediatrics ,Tue,Morning,52,2.4,3,1,Yes,09:00,No
+1215,54.0,Female,General,Thu,Afternoon,4,4.2,3,0,No,09:00,No
+1216,55.0,Female,General,Tue,Evening,6,5.1,3,1,No,09:00,No
+1217,22.0,Male,Dental,Wed,Morning,30,6.9,3,1,Yes,09:00,No
+1218,86.0,M,Cardiology,Thu,Morning,43,9.1,3,1,Yes,,Yes
+1219,71.0,Female,pediatrics ,Tue,Evening,48,6.3,3,0,No,,Yes
+1220,78.0,Male,General,Mon,Morning,26,8.8,0,0,Yes,09:00,No
+1221,88.0,Male,Cardiology,Thu,Evening,38,9.8,2,2,Yes,09:00,No
+1222,32.0,Female,pediatrics ,Fri,Evening,33,6.1,2,0,Yes,09:00,No
+1223,13.0,Male,pediatrics ,Wed,Afternoon,57,11.3,3,1,No,,Yes
+1224,77.0,Female,General,Fri,Afternoon,39,13.1,1,0,Yes,09:00,No
+1225,43.0,Female,pediatrics ,Mon,Afternoon,25,10.0,3,1,Yes,09:00,No
+1226,86.0,M,General,Fri,Afternoon,58,,0,0,No,09:00,No
+1227,62.0,Male,General,Fri,Evening,6,8.2,1,0,Yes,09:00,No
+1228,23.0,Female,pediatrics ,Tue,Evening,59,15.3,2,0,No,,Yes
+1229,32.0,Female,General,Mon,Morning,9,7.1,2,0,No,09:00,No
+1230,55.0, female,Cardiology,Thu,Morning,17,4.2,2,1,No,09:00,No
+1231,36.0,Female,General,Fri,Afternoon,49,7.2,2,0,Yes,09:00,No
+1232,26.0,Male,Dental,Mon,Afternoon,44,2.3,3,1,No,09:00,No
+1233,19.0,Male,General,Thu,Evening,58,2.1,4,1,No,,Yes
+1234,58.0,Female,Cardiology,Fri,Morning,44,13.1,9,1,Yes,,Yes
+1235,4.0,Male,Cardiology,Mon,Afternoon,38,18.5,0,0,Yes,,Yes
+1236,9.0,Male,Dental,Wed,Morning,20,5.5,1,0,Yes,09:00,No
+1237,4.0,Male,Cardiology,Mon,Afternoon,0,13.2,3,0,Yes,,Yes
+1238,66.0,Female,General,Mon,Evening,7,1.1,2,0,Yes,09:00,No
+1239,3.0,Female,Cardiology,Wed,Morning,17,10.0,4,2,Yes,,Yes
+1240,250.0,Female,Cardiology,Tue,Morning,2,7.1,8,3,Yes,09:00,No
+1241,11.0,Male,Cardiology,Mon,Afternoon,30,20.5,1,1,Yes,09:00,No
+1242,53.0,Male,Dental,Fri,Evening,46,6.4,4,2,Yes,09:00,No
+1243,4.0,Male,Cardiology,Tue,Afternoon,57,3.0,2,0,No,,Yes
+1244,3.0,Male,Cardiology,Fri,Evening,29,1.8,3,0,Yes,09:00,No
+1245,,Female,pediatrics ,Mon,Morning,52,7.2,4,1,Yes,,Yes
+1246,62.0,Female,Cardiology,Wed,Evening,59,8.2,4,3,Yes,09:00,No
+1247,10.0,Male,Cardiology,Thu,Morning,51,6.1,4,2,Yes,09:00,No
+1248,45.0,Male,General,Wed,Morning,27,13.4,2,1,Yes,09:00,No
+1249,73.0,Male,Dental,Wed,Afternoon,19,17.2,3,1,Yes,,Yes
+1250,56.0,Female,Dental,Thu,Morning,58,5.5,2,0,No,09:00,No
+1251,67.0,Female,Dental,Mon,Evening,14,1.3,3,0,No,09:00,No
+1252,29.0,Male,General,Fri,Evening,24,8.8,3,0,No,09:00,No
+1253,84.0,Female,Cardiology,Thu,Afternoon,4,15.5,2,0,No,09:00,No
+1254,13.0,Female,Cardiology,Thu,Afternoon,47,5.5,3,1,No,09:00,No
+1255,54.0,Male,pediatrics ,Wed,Evening,38,,2,0,Yes,,Yes
+1256,39.0,Male,Cardiology,Tue,Evening,5,2.8,6,1,No,09:00,No
+1257,3.0, female,Cardiology,Wed,Afternoon,13,8.7,3,0,No,09:00,No
+1258,85.0,Male,Cardiology,Thu,Evening,33,10.6,5,1,No,09:00,No
+1259,63.0,Male,pediatrics ,Fri,Morning,32,8.8,2,1,No,,Yes
+1260,21.0,Female,Dental,Fri,Morning,48,24.1,5,3,Yes,09:00,No
+1261,5.0,Female,pediatrics ,Mon,Morning,15,18.4,4,1,No,09:00,No
+1262,61.0,Male,Cardiology,Mon,Morning,55,11.8,1,1,No,,Yes
+1263,49.0,Female,pediatrics ,Fri,Morning,26,14.5,5,1,Yes,09:00,No
+1264,5.0,M,pediatrics ,Tue,Afternoon,49,8.6,2,0,Yes,09:00,No
+1265,88.0,Male,Dental,Wed,Evening,14,6.8,2,1,No,09:00,No
+1266,64.0,Female,Dental,Mon,Afternoon,2,5.0,2,0,Yes,09:00,No
+1267,42.0,Male,pediatrics ,Mon,Afternoon,3,2.7,1,0,Yes,09:00,No
+1268,22.0,Male,pediatrics ,Wed,Morning,22,18.9,2,1,Yes,09:00,No
+1269,25.0,Female,Cardiology,Thu,Morning,57,24.7,2,0,No,09:00,No
+1270,41.0,Female,Dental,Thu,Afternoon,2,7.3,3,0,Yes,09:00,No
+1271,6.0,Male,Cardiology,Fri,Morning,22,7.4,3,2,Yes,09:00,No
+1272,33.0,Female,General,Mon,Evening,6,10.9,3,0,Yes,09:00,No
+1273,20.0,Female,Cardiology,Tue,Afternoon,55,6.4,1,1,Yes,,Yes
+1274,11.0,Male,pediatrics ,Wed,Afternoon,40,3.0,4,1,No,,Yes
+1275,12.0,Male,pediatrics ,Wed,Morning,45,2.3,1,1,No,09:00,No
+1276,31.0,Male,pediatrics ,Mon,Morning,42,24.1,6,1,No,,Yes
+1277,35.0, female,pediatrics ,Wed,Morning,39,1.5,3,3,No,,Yes
+1278,32.0, female,Dental,Fri,Evening,46,9.1,1,0,No,09:00,No
+1279,250.0,Female,pediatrics ,Mon,Afternoon,0,1.7,4,2,Yes,09:00,No
+1280,47.0,Female,General,Fri,Evening,51,6.6,0,0,No,09:00,No
+1281,18.0,Male,Cardiology,Wed,Afternoon,44,5.4,2,0,Yes,,Yes
+1282,87.0,Female,General,Wed,Evening,44,2.0,5,2,No,09:00,No
+1283,65.0,Male,pediatrics ,Thu,Evening,23,11.1,2,1,No,09:00,No
+1284,42.0,Male,Dental,Thu,Morning,48,2.8,1,0,Yes,09:00,No
+1285,5.0,Female,pediatrics ,Thu,Morning,22,1.8,1,0,No,09:00,No
+1286,82.0,Male,Cardiology,Mon,Evening,2,12.0,6,1,No,,Yes
+1287,67.0,Male,Cardiology,Tue,Morning,54,5.5,0,0,Yes,09:00,No
+1288,42.0, female,Dental,Fri,Evening,14,3.8,2,0,No,09:00,No
+1289,15.0,Female,Dental,Mon,Afternoon,6,12.5,1,0,Yes,09:00,No
+1290,10.0, female,Cardiology,Thu,Evening,37,2.7,4,1,Yes,,Yes
+1291,26.0,Female,Cardiology,Wed,Morning,14,1.4,2,0,Yes,09:00,No
+1292,21.0,Male,Dental,Mon,Morning,51,16.4,3,1,Yes,09:00,No
+1293,19.0,Male,General,Mon,Afternoon,26,22.0,1,0,No,,Yes
+1294,37.0,Female,General,Fri,Morning,0,6.5,0,0,No,09:00,No
+1295,5.0,Female,General,Mon,Morning,57,6.4,2,1,No,09:00,No
+1296,29.0,Male,General,Mon,Afternoon,30,,7,2,No,,Yes
+1297,78.0,Male,General,Mon,Morning,15,15.4,1,0,No,09:00,No
+1298,78.0,Female,General,Thu,Morning,40,3.0,2,1,Yes,09:00,No
+1299,1.0,Male,General,Fri,Evening,31,5.7,2,0,Yes,09:00,No
+1300,61.0,Male,pediatrics ,Mon,Morning,1,8.6,4,0,No,,Yes
+1301,89.0,Female,General,Thu,Evening,45,12.5,2,0,No,,Yes
+1302,52.0,Male,Dental,Thu,Evening,24,11.6,5,0,Yes,09:00,No
+1303,35.0,Female,General,Tue,Evening,41,10.3,2,0,No,09:00,No
+1304,44.0,Female,pediatrics ,Mon,Morning,53,15.3,3,0,Yes,09:00,No
+1305,19.0,Male,General,Wed,Morning,36,6.8,1,0,Yes,09:00,No
+1306,36.0,Female,Dental,Mon,Evening,40,19.0,2,1,Yes,,Yes
+1307,84.0, female,Dental,Mon,Morning,15,4.6,4,0,Yes,09:00,No
+1308,55.0,Male,pediatrics ,Wed,Afternoon,14,11.7,3,1,Yes,,Yes
+1309,,Male,Dental,Fri,Afternoon,24,5.1,0,0,No,09:00,No
+1310,12.0,Female,Dental,Fri,Evening,51,6.6,4,0,No,,Yes
+1311,81.0,Female,pediatrics ,Thu,Evening,31,7.4,2,0,No,09:00,No
+1312,15.0,Male,pediatrics ,Tue,Morning,20,4.9,4,0,Yes,09:00,No
+1313,65.0,Male,Cardiology,Tue,Afternoon,46,15.8,1,0,No,,Yes
+1314,27.0,Male,pediatrics ,Thu,Afternoon,51,5.3,2,0,No,09:00,No
+1315,25.0,Female,pediatrics ,Mon,Evening,54,7.1,3,0,Yes,09:00,No
+1316,,Female,Dental,Wed,Afternoon,17,10.8,3,0,Yes,09:00,No
+1317,34.0,Female,pediatrics ,Thu,Morning,42,31.0,0,0,Yes,09:00,No
+1318,61.0,Male,General,Fri,Evening,35,11.1,3,0,No,,Yes
+1319,38.0,Female,Dental,Mon,Afternoon,26,7.5,2,1,No,09:00,No
+1320,,Male,Dental,Tue,Morning,23,1.1,2,0,No,,Yes
+1321,24.0,Female,pediatrics ,Tue,Morning,6,6.4,2,0,No,09:00,No
+1322,15.0,Female,General,Wed,Morning,16,4.2,2,0,No,09:00,No
+1323,36.0,Male,pediatrics ,Mon,Evening,32,5.6,3,1,Yes,09:00,No
+1324,81.0,Male,General,Fri,Evening,53,5.1,1,0,No,09:00,No
+1325,86.0,M,Cardiology,Fri,Afternoon,51,10.7,3,0,Yes,,Yes
+1326,,Female,Dental,Tue,Morning,11,6.3,3,2,No,09:00,No
+1327,11.0,Male,Cardiology,Wed,Evening,40,3.4,1,1,No,09:00,No
+1328,44.0,Female,pediatrics ,Wed,Afternoon,5,13.4,2,1,No,,Yes
+1329,5.0,Male,pediatrics ,Mon,Afternoon,40,2.5,1,1,Yes,09:00,No
+1330,45.0,Male,General,Fri,Morning,20,7.3,3,0,No,09:00,No
+1331,52.0,Female,Cardiology,Thu,Evening,26,6.5,2,1,No,09:00,No
+1332,69.0,Male,General,Tue,Morning,43,9.3,3,1,No,09:00,No
+1333,30.0,Female,Dental,Wed,Afternoon,25,15.4,4,2,No,,Yes
+1334,4.0,Female,pediatrics ,Tue,Afternoon,48,34.1,2,1,Yes,09:00,No
+1335,41.0,Female,Dental,Tue,Afternoon,32,7.5,3,1,Yes,,Yes
+1336,39.0,Female,General,Tue,Afternoon,59,4.2,0,0,Yes,,Yes
+1337,56.0,Male,General,Mon,Afternoon,38,,3,1,No,,Yes
+1338,9.0,Male,General,Fri,Afternoon,17,3.8,2,0,Yes,09:00,No
+1339,55.0,Male,Cardiology,Thu,Afternoon,46,9.0,2,0,No,09:00,No
+1340,36.0,Male,Dental,Fri,Afternoon,24,0.8,3,1,Yes,09:00,No
+1341,66.0,Male,General,Mon,Evening,32,2.3,7,2,No,,Yes
+1342,88.0,Female,pediatrics ,Thu,Evening,8,9.0,3,0,Yes,09:00,No
+1343,21.0,Female,Cardiology,Wed,Morning,7,13.8,2,1,No,09:00,No
+1344,68.0,Female,Dental,Thu,Evening,34,13.9,1,1,Yes,09:00,No
+1345,12.0, female,Dental,Fri,Morning,11,7.8,3,1,Yes,,Yes
+1346,88.0, female,Dental,Tue,Morning,59,12.6,1,1,No,09:00,No
+1347,43.0,Male,Cardiology,Mon,Afternoon,51,15.6,1,0,Yes,,Yes
+1348,67.0,Female,Cardiology,Mon,Morning,42,5.3,2,1,Yes,,Yes
+1349,70.0,Female,Cardiology,Wed,Afternoon,44,14.6,4,1,Yes,09:00,No
+1350,55.0,Male,General,Mon,Morning,35,1.6,3,0,No,09:00,No
+1351,35.0,Female,Cardiology,Mon,Afternoon,3,2.3,2,0,Yes,09:00,No
+1352,68.0,Male,pediatrics ,Mon,Evening,23,5.5,2,0,Yes,09:00,No
+1353,43.0,Female,pediatrics ,Tue,Evening,29,1.4,2,0,No,09:00,No
+1354,59.0,Female,pediatrics ,Mon,Afternoon,54,10.8,4,1,No,,Yes
+1355,55.0,Male,Cardiology,Wed,Morning,13,4.7,5,1,Yes,09:00,No
+1356,42.0, female,Cardiology,Thu,Evening,29,,1,0,Yes,09:00,No
+1357,11.0,Male,General,Tue,Morning,20,6.7,2,0,Yes,09:00,No
+1358,250.0,Female,Cardiology,Mon,Afternoon,8,5.4,2,0,Yes,09:00,No
+1359,84.0,Female,Dental,Wed,Morning,6,3.8,4,3,No,09:00,No
+1360,47.0,Male,Cardiology,Mon,Afternoon,21,10.5,4,1,Yes,09:00,No
+1361,57.0,Male,Dental,Thu,Morning,4,4.6,1,1,No,09:00,No
+1362,24.0,Female,General,Tue,Evening,4,6.6,3,0,No,09:00,No
+1363,63.0,Male,Cardiology,Wed,Morning,21,9.3,4,0,Yes,09:00,No
+1364,44.0,Female,Cardiology,Tue,Afternoon,12,15.5,2,0,Yes,09:00,No
+1365,20.0,Female,Cardiology,Tue,Afternoon,33,14.7,3,0,Yes,09:00,No
+1366,14.0,Male,General,Mon,Afternoon,1,4.9,6,3,No,09:00,No
+1367,36.0,Male,Cardiology,Wed,Afternoon,18,3.6,2,1,No,09:00,No
+1368,51.0,Female,pediatrics ,Mon,Morning,27,17.7,1,0,Yes,09:00,No
+1369,25.0,Female,pediatrics ,Thu,Evening,57,4.6,1,0,Yes,09:00,No
+1370,22.0,M,Cardiology,Tue,Afternoon,38,10.2,4,0,No,,Yes
+1371,24.0,Male,Cardiology,Wed,Morning,52,1.3,1,1,Yes,,Yes
+1372,27.0,Male,Dental,Wed,Morning,20,0.8,1,0,Yes,09:00,No
+1373,66.0,Female,Cardiology,Thu,Afternoon,26,7.5,4,1,Yes,09:00,No
+1374,45.0,M,Dental,Thu,Evening,25,6.0,7,1,No,09:00,No
+1375,42.0,Male,Cardiology,Wed,Evening,53,12.0,1,1,No,,Yes
+1376,,Male,pediatrics ,Fri,Afternoon,57,3.9,3,1,Yes,09:00,No
+1377,49.0,Female,Dental,Tue,Afternoon,57,8.8,3,1,Yes,09:00,No
+1378,86.0,Male,pediatrics ,Thu,Morning,45,11.6,3,0,Yes,09:00,No
+1379,67.0,Male,pediatrics ,Tue,Afternoon,30,4.0,1,0,No,09:00,No
+1380,40.0,Male,Cardiology,Thu,Morning,32,5.5,4,1,Yes,09:00,No
+1381,28.0,M,Cardiology,Wed,Evening,58,2.7,3,0,Yes,09:00,No
+1382,32.0,Male,General,Fri,Afternoon,17,12.3,2,0,Yes,,Yes
+1383,3.0,Female,Dental,Tue,Morning,20,10.6,2,1,No,09:00,No
+1384,3.0,Female,Dental,Wed,Evening,53,11.1,2,1,Yes,09:00,No
+1385,70.0,Male,Cardiology,Mon,Evening,23,5.9,3,1,No,09:00,No
+1386,76.0,Female,General,Thu,Morning,14,10.4,3,1,No,09:00,No
+1387,87.0,Female,pediatrics ,Mon,Morning,33,6.4,1,0,No,09:00,No
+1388,56.0,Male,General,Wed,Morning,19,19.7,3,1,Yes,09:00,No
+1389,83.0,Female,Dental,Mon,Afternoon,53,7.1,2,1,Yes,,Yes
+1390,38.0,Male,General,Tue,Afternoon,54,14.1,4,1,Yes,09:00,No
+1391,23.0,Female,General,Wed,Evening,18,,6,0,Yes,09:00,No
+1392,22.0,Female,pediatrics ,Tue,Evening,31,17.0,3,1,No,09:00,No
+1393,22.0,Female,Dental,Tue,Evening,59,3.6,1,1,Yes,09:00,No
+1394,67.0,Male,General,Mon,Evening,44,9.7,2,0,Yes,,Yes
+1395,1.0,Male,General,Thu,Morning,12,4.3,1,0,No,09:00,No
+1396,85.0,Female,Cardiology,Thu,Morning,35,8.6,3,1,Yes,09:00,No
+1397,69.0,Female,Dental,Wed,Evening,37,4.6,5,2,Yes,09:00,No
+1398,34.0,Female,Cardiology,Mon,Afternoon,39,7.1,4,0,No,09:00,No
+1399,63.0,Male,pediatrics ,Mon,Morning,1,5.1,4,2,No,09:00,No
+1400,13.0,M,Dental,Thu,Evening,17,11.3,0,0,No,09:00,No
+1401,39.0,Male,Dental,Fri,Morning,51,9.9,2,0,Yes,09:00,No
+1402,10.0,Female,Cardiology,Fri,Evening,14,4.1,3,0,No,,Yes
+1403,10.0,Male,Dental,Wed,Evening,17,4.0,2,1,No,09:00,No
+1404,1.0,Female,pediatrics ,Wed,Afternoon,19,3.4,5,1,Yes,09:00,No
+1405,71.0,Female,General,Mon,Afternoon,10,2.8,3,0,Yes,09:00,No
+1406,67.0,Female,Dental,Mon,Evening,9,11.9,3,0,No,09:00,No
+1407,80.0,Female,pediatrics ,Thu,Evening,20,3.2,1,1,Yes,,Yes
+1408,88.0,Female,Cardiology,Wed,Afternoon,52,9.1,3,0,Yes,,Yes
+1409,86.0,Male,pediatrics ,Wed,Morning,0,4.8,4,1,No,09:00,No
+1410,89.0,Female,Cardiology,Tue,Morning,16,13.9,2,0,No,09:00,No
+1411,2.0,Male,General,Tue,Afternoon,3,22.9,0,0,Yes,09:00,No
+1412,70.0, female,pediatrics ,Fri,Morning,33,0.2,5,2,No,,Yes
+1413,65.0,Male,Cardiology,Fri,Evening,15,3.6,0,0,No,09:00,No
+1414,15.0,Female,pediatrics ,Thu,Afternoon,47,4.7,0,0,No,09:00,No
+1415,250.0,Male,Cardiology,Tue,Evening,35,6.1,3,1,Yes,,Yes
+1416,88.0,Female,Cardiology,Thu,Morning,47,5.8,4,2,Yes,09:00,No
+1417,79.0,Female,Dental,Tue,Morning,38,2.2,4,2,No,09:00,No
+1418,30.0,Female,Cardiology,Wed,Afternoon,26,23.2,3,2,Yes,,Yes
+1419,7.0,Male,pediatrics ,Mon,Morning,51,6.0,3,1,No,,Yes
+1420,30.0,Male,General,Thu,Evening,28,9.9,4,1,No,09:00,No
+1421,1.0,Male,General,Mon,Afternoon,56,10.1,1,1,Yes,09:00,No
+1422,62.0,Male,General,Thu,Evening,59,1.8,2,1,No,09:00,No
+1423,34.0,Male,Cardiology,Thu,Evening,35,5.4,4,0,No,09:00,No
+1424,5.0,Male,General,Mon,Morning,40,11.9,4,0,No,09:00,No
+1425,88.0,Male,Cardiology,Wed,Evening,15,17.7,3,1,No,09:00,No
+1426,74.0,Female,General,Tue,Morning,48,5.5,3,0,No,09:00,No
+1427,81.0,M,pediatrics ,Wed,Evening,40,2.1,2,1,No,,Yes
+1428,89.0,Male,General,Mon,Evening,54,4.4,2,0,No,09:00,No
+1429,2.0,Male,pediatrics ,Thu,Evening,16,5.3,2,0,No,09:00,No
+1430,69.0,Female,pediatrics ,Wed,Afternoon,47,5.1,1,0,Yes,09:00,No
+1431,71.0,Female,Dental,Tue,Morning,28,3.4,1,1,Yes,09:00,No
+1432,70.0,Male,pediatrics ,Fri,Morning,11,1.9,1,0,Yes,09:00,No
+1433,24.0,Female,pediatrics ,Thu,Morning,10,2.7,5,3,No,,Yes
+1434,35.0,Female,pediatrics ,Thu,Evening,33,4.4,5,1,Yes,09:00,No
+1435,83.0,Male,Dental,Mon,Afternoon,19,11.7,3,1,No,09:00,No
+1436,6.0,Male,Dental,Wed,Morning,6,14.9,1,0,Yes,09:00,No
+1437,58.0,Male,Cardiology,Thu,Morning,25,7.7,2,0,Yes,09:00,No
+1438,71.0,Male,Dental,Fri,Morning,39,,1,0,Yes,09:00,No
+1439,72.0,Female,Cardiology,Thu,Morning,19,4.7,3,1,No,,Yes
+1440,54.0,Female,General,Mon,Evening,57,0.9,1,1,No,,Yes
+1441,69.0,Male,pediatrics ,Thu,Evening,46,18.0,4,0,No,09:00,No
+1442,81.0,Female,Dental,Mon,Afternoon,30,4.1,2,0,No,,Yes
+1443,69.0,Male,Dental,Tue,Evening,56,9.3,1,0,Yes,,Yes
+1444,11.0,M,Cardiology,Fri,Afternoon,25,14.2,6,5,No,09:00,No
+1445,22.0,Male,pediatrics ,Fri,Morning,8,21.3,1,0,Yes,09:00,No
+1446,28.0,Male,Dental,Fri,Evening,2,12.6,2,0,Yes,09:00,No
+1447,31.0,Male,General,Tue,Morning,56,5.1,3,0,No,09:00,No
+1448,33.0,Male,pediatrics ,Thu,Evening,57,10.2,6,0,No,09:00,No
+1449,20.0,Female,pediatrics ,Thu,Evening,44,,2,0,Yes,09:00,No
+1450,61.0,Female,pediatrics ,Tue,Morning,6,4.0,1,1,No,09:00,No
+1451,10.0,Female,Cardiology,Fri,Morning,17,1.8,7,2,Yes,09:00,No
+1452,71.0,Male,General,Fri,Afternoon,2,3.4,2,1,No,09:00,No
+1453,59.0,Female,General,Mon,Evening,3,9.8,3,1,No,09:00,No
+1454,86.0,Male,Dental,Thu,Morning,14,5.2,3,1,No,09:00,No
+1455,1.0,Male,pediatrics ,Wed,Evening,34,6.6,3,0,No,09:00,No
+1456,27.0,Female,General,Thu,Afternoon,3,10.9,3,1,No,09:00,No
+1457,80.0,Male,Dental,Wed,Evening,59,3.3,5,0,Yes,09:00,No
+1458,44.0,Female,General,Tue,Afternoon,27,6.3,3,1,No,09:00,No
+1459,50.0,Female,pediatrics ,Mon,Afternoon,15,4.6,1,1,Yes,09:00,No
+1460,3.0,Female,General,Wed,Afternoon,30,20.2,1,0,Yes,09:00,No
+1461,68.0,Female,pediatrics ,Fri,Morning,47,12.4,3,0,No,,Yes
+1462,23.0,M,General,Fri,Morning,18,5.2,0,0,No,09:00,No
+1463,86.0,M,Cardiology,Tue,Morning,2,5.0,3,0,Yes,09:00,No
+1464,34.0,Male,Dental,Fri,Evening,3,21.8,2,0,Yes,09:00,No
+1465,17.0,Male,pediatrics ,Tue,Afternoon,51,20.6,1,0,No,,Yes
+1466,53.0,Male,Cardiology,Wed,Afternoon,6,9.7,1,0,Yes,09:00,No
+1467,43.0,Male,pediatrics ,Tue,Evening,38,6.8,3,0,Yes,09:00,No
+1468,42.0,Male,General,Wed,Evening,23,2.3,1,0,Yes,,Yes
+1469,85.0,Female,Cardiology,Wed,Morning,46,3.4,4,2,Yes,,Yes
+1470,33.0,Male,pediatrics ,Thu,Afternoon,3,2.1,3,1,No,09:00,No
+1471,36.0,M,Cardiology,Wed,Afternoon,53,14.6,2,0,No,09:00,No
+1472,56.0,Female,Dental,Wed,Evening,41,2.3,3,2,No,09:00,No
+1473,16.0,Female,Cardiology,Thu,Evening,26,4.9,1,0,Yes,09:00,No
+1474,74.0,Female,Cardiology,Wed,Afternoon,12,1.1,4,1,No,09:00,No
+1475,21.0,Female,pediatrics ,Wed,Morning,58,1.6,1,0,No,,Yes
+1476,22.0,Male,Dental,Mon,Afternoon,18,11.3,3,0,Yes,09:00,No
+1477,1.0,Female,Dental,Fri,Morning,29,8.7,3,1,Yes,09:00,No
+1478,31.0, female,Dental,Mon,Evening,23,7.0,3,1,Yes,09:00,No
+1479,52.0,Male,pediatrics ,Fri,Evening,13,5.0,4,1,No,09:00,No
+1480,63.0,Female,Cardiology,Thu,Evening,24,1.4,5,1,No,09:00,No
+1481,80.0,Male,pediatrics ,Fri,Morning,9,4.5,2,0,Yes,09:00,No
+1482,70.0,Male,Dental,Mon,Afternoon,0,6.1,2,1,Yes,09:00,No
+1483,29.0,Male,pediatrics ,Tue,Evening,17,10.8,1,0,Yes,09:00,No
+1484,74.0,Female,pediatrics ,Mon,Afternoon,6,14.0,2,0,No,09:00,No
+1485,18.0,Male,General,Wed,Evening,24,11.5,4,0,Yes,09:00,No
+1486,19.0,Female,Cardiology,Fri,Afternoon,51,8.6,1,0,Yes,09:00,No
+1487,32.0,Female,Cardiology,Thu,Afternoon,9,6.9,2,0,Yes,,Yes
+1488,48.0,Female,Cardiology,Thu,Afternoon,0,8.0,2,1,No,,Yes
+1489,19.0,Female,Cardiology,Fri,Morning,6,4.2,3,2,Yes,09:00,No
+1490,81.0,Male,General,Mon,Afternoon,30,7.4,3,1,No,,Yes
+1491,25.0,Female,pediatrics ,Thu,Morning,16,6.0,3,1,No,09:00,No
+1492,35.0,Male,pediatrics ,Tue,Evening,29,27.6,0,0,No,09:00,No
+1493,54.0,Female,Dental,Thu,Afternoon,1,8.2,2,0,Yes,09:00,No
+1494,39.0,Male,Cardiology,Thu,Afternoon,19,0.8,4,2,Yes,09:00,No
+1495,,Female,pediatrics ,Thu,Evening,24,4.8,3,2,Yes,,Yes
+1496,88.0, female,Cardiology,Wed,Afternoon,25,5.5,3,0,No,09:00,No
+1497,39.0,Male,Cardiology,Thu,Evening,33,12.6,4,1,No,09:00,No
+1498,11.0,Female,pediatrics ,Wed,Afternoon,46,9.0,3,0,No,,Yes
+1499,65.0,Male,pediatrics ,Thu,Evening,28,8.6,2,0,No,09:00,No
+1500,63.0,Female,Dental,Wed,Evening,50,16.7,2,1,No,,Yes
+92,27.0,Male,General,Thu,Afternoon,48,3.9,2,0,Yes,09:00,No
+76,250.0,Male,General,Mon,Morning,28,10.3,6,2,Yes,,Yes
+1265,88.0,Male,Dental,Wed,Evening,14,6.8,2,1,No,09:00,No
+331,73.0,Male,Cardiology,Tue,Morning,32,4.4,4,0,Yes,,Yes
+1350,55.0,Male,General,Mon,Morning,35,1.6,3,0,No,09:00,No
+775,8.0,Male,Dental,Wed,Morning,50,13.2,1,0,Yes,09:00,No
+1039,42.0,Male,Cardiology,Wed,Afternoon,26,20.1,2,0,Yes,09:00,No
+1286,82.0,Male,Cardiology,Mon,Evening,2,12.0,6,1,No,,Yes
+1166,54.0,Female,Dental,Tue,Afternoon,6,7.0,6,1,Yes,09:00,No
+336,13.0,Male,Cardiology,Wed,Morning,48,10.3,1,0,Yes,,Yes
+686,17.0,Male,General,Tue,Evening,48,4.5,5,3,No,,Yes
+182,88.0,Male,Dental,Fri,Afternoon,9,5.4,4,1,No,09:00,No
+1221,88.0,Male,Cardiology,Thu,Evening,38,9.8,2,2,Yes,09:00,No
+102,22.0,Male,Dental,Mon,Afternoon,11,,0,0,No,09:00,No
+693,29.0,Female,General,Thu,Morning,55,3.6,4,0,Yes,09:00,No
+1127,32.0,Female,General,Wed,Afternoon,51,2.5,0,0,Yes,09:00,No
+170,58.0,Male,General,Wed,Morning,1,7.1,3,1,Yes,09:00,No
+927,8.0,Female,General,Mon,Afternoon,32,4.3,1,0,No,09:00,No
+1296,29.0,Male,General,Mon,Afternoon,30,,7,2,No,,Yes
+415,42.0,Male,General,Mon,Morning,1,2.9,3,0,Yes,09:00,No
+1411,2.0,Male,General,Tue,Afternoon,3,22.9,0,0,Yes,09:00,No
+1280,47.0,Female,General,Fri,Evening,51,6.6,0,0,No,09:00,No
+1465,17.0,Male,pediatrics ,Tue,Afternoon,51,20.6,1,0,No,,Yes
+809,84.0,Male,General,Thu,Afternoon,23,14.6,3,0,No,09:00,No
+103,50.0,Female,Dental,Wed,Afternoon,48,5.8,1,0,Yes,09:00,No
+1400,13.0,M,Dental,Thu,Evening,17,11.3,0,0,No,09:00,No
+1244,3.0,Male,Cardiology,Fri,Evening,29,1.8,3,0,Yes,09:00,No
+923,12.0,Female,General,Mon,Morning,26,6.8,2,1,No,,Yes
+1298,78.0,Female,General,Thu,Morning,40,3.0,2,1,Yes,09:00,No
+762,22.0,Female,General,Thu,Morning,33,5.7,3,1,No,09:00,No
