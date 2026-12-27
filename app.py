@@ -1,13 +1,22 @@
 import io
 import os
 import sys
-import pandas as pd, streamlit as st
-from sklearn.inspection import permutation_importance
-from python_ml import core
+import importlib.util
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 if ROOT not in sys.path:
     sys.path.insert(0, ROOT)
+
+import pandas as pd, streamlit as st
+from sklearn.inspection import permutation_importance
+
+try:
+    from python_ml import core
+except ModuleNotFoundError:
+    core_path = os.path.join(ROOT, "python_ml", "core.py")
+    spec = importlib.util.spec_from_file_location("clinicai_core", core_path)
+    core = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(core)
 
 st.set_page_config(page_title="ClinicAI", layout="wide")
 st.title("ClinicAI")
