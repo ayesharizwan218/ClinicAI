@@ -1,7 +1,13 @@
 import io
+import os
+import sys
 import pandas as pd, streamlit as st
 from sklearn.inspection import permutation_importance
 from python_ml import core
+
+ROOT = os.path.dirname(os.path.abspath(__file__))
+if ROOT not in sys.path:
+    sys.path.insert(0, ROOT)
 
 st.set_page_config(page_title="ClinicAI", layout="wide")
 st.title("ClinicAI")
